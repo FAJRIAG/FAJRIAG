@@ -1,236 +1,253 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="100%" height="100%">
   <defs>
     <style>
-      @keyframes pulseStream {
-        0% { stroke-dashoffset: 800; }
+      @keyframes streamBeam {
+        0% { stroke-dashoffset: 820; }
         100% { stroke-dashoffset: 0; }
       }
-      @keyframes areaPulse {
-        0%, 100% { opacity: 0.78; }
+      @keyframes chartBreath {
+        0%, 100% { opacity: 0.76; }
         50% { opacity: 1; }
       }
-      .vel-stream {
-        stroke-dasharray: 90 710;
-        animation: pulseStream 3.2s linear infinite;
+      .trace-beam {
+        stroke-dasharray: 95 725;
+        animation: streamBeam 3.4s linear infinite;
       }
-      .vel-area {
-        animation: areaPulse 3.5s ease-in-out infinite;
+      .trace-fill {
+        animation: chartBreath 3.8s ease-in-out infinite;
       }
     </style>
 
-    <linearGradient id="telBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060911"/>
-      <stop offset="100%" stop-color="#0B1120"/>
+    <linearGradient id="telObsidian" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="50%" stop-color="#0D0D11"/>
+      <stop offset="100%" stop-color="#09090B"/>
     </linearGradient>
 
-    <linearGradient id="panelBg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#090D16"/>
+    <linearGradient id="bentoSurface" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141419"/>
+      <stop offset="100%" stop-color="#0B0B0E"/>
     </linearGradient>
 
-    <linearGradient id="chartFill" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.42"/>
-      <stop offset="70%" stop-color="#6366F1" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#090D16" stop-opacity="0.0"/>
+    <linearGradient id="velAreaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.42"/>
+      <stop offset="65%" stop-color="#F97316" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0B0B0E" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="chartStroke" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0EA5E9"/>
-      <stop offset="50%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#818CF8"/>
+    <linearGradient id="velLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="55%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#10B981"/>
     </linearGradient>
 
-    <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="barShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
       <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.35"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="telLaser" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    <linearGradient id="telSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
     </linearGradient>
 
-    <pattern id="telGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.5" stroke-opacity="0.4"/>
+    <pattern id="telDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.8" fill="#27272A"/>
     </pattern>
 
-    <clipPath id="telClip">
-      <rect width="1200" height="340" rx="12"/>
+    <clipPath id="telOuterClip">
+      <rect width="1200" height="356" rx="13"/>
     </clipPath>
 
-    <clipPath id="barClip">
-      <rect x="0" y="0" width="504" height="12" rx="3"/>
+    <clipPath id="stackBarClip">
+      <rect x="0" y="0" width="504" height="14" rx="4"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#telClip)">
-    <!-- Main Frame -->
-    <rect width="1200" height="340" rx="12" fill="url(#telBg)"/>
-    <rect width="1200" height="340" rx="12" fill="url(#telGrid)"/>
-    <rect x="1" y="1" width="1198" height="338" rx="11" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  <g clip-path="url(#telOuterClip)">
+    <!-- Canvas -->
+    <rect width="1200" height="356" rx="13" fill="url(#telObsidian)"/>
+    <rect width="1200" height="356" rx="13" fill="url(#telDots)"/>
 
-    <!-- Top Sweeping Laser -->
-    <rect x="-280" y="0.5" width="280" height="2" fill="url(#telLaser)">
-      <animate attributeName="x" values="-280;1200" dur="6s" repeatCount="indefinite"/>
-    </rect>
+    <!-- Top Header Ribbon -->
+    <rect x="0" y="0" width="1200" height="40" fill="#121216"/>
+    <line x1="0" y1="40" x2="1200" y2="40" stroke="#27272A" stroke-width="1"/>
 
-    <!-- Header with Radar Ping -->
-    <circle cx="44" cy="30" r="4" fill="#10B981">
-      <animate attributeName="r" values="4;11" dur="1.8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.7;0" dur="1.8s" repeatCount="indefinite"/>
+    <circle cx="34" cy="20" r="4" fill="#10B981">
+      <animate attributeName="r" values="4;11" dur="1.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0" dur="1.9s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="44" cy="30" r="4" fill="#10B981"/>
-    <text x="58" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="1.2">
-      GITHUB ENGINEERING TELEMETRY // VERIFIED GRAPHQL METRICS (@FAJRIAG)
+    <circle cx="34" cy="20" r="4" fill="#10B981"/>
+    <text x="48" y="24" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F4F4F5" letter-spacing="1.3">
+      GITHUB ENGINEERING TELEMETRY // PORTFOLIO FOOTPRINT &amp; STACK ALLOCATION (@FAJRIAG)
     </text>
-    <text x="1164" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#64748B">
-      2020 — PRESENT · 66 REPOSITORIES
+    <text x="1166" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#A1A1AA">
+      2020 — PRESENT · 79 SYSTEMS
     </text>
-    <line x1="36" y1="48" x2="1164" y2="48" stroke="#1E293B" stroke-width="1"/>
 
-    <!-- ================= LEFT PANEL: CORE CONTRIBUTION & STREAK STATS (x: 36..584) ================= -->
-    <g transform="translate(36, 66)">
-      <rect x="0" y="0" width="548" height="246" rx="10" fill="url(#panelBg)" stroke="#1E293B" stroke-width="1.2"/>
-      <rect x="0" y="0" width="548" height="3" rx="1.5" fill="#38BDF8"/>
+    <!-- ================= LEFT BENTO: METRICS & MULTI-LANGUAGE ALLOCATION (x: 32..584) ================= -->
+    <g transform="translate(32, 58)">
+      <rect x="0" y="0" width="552" height="274" rx="10" fill="url(#bentoSurface)" stroke="#27272A" stroke-width="1.2"/>
+      <rect x="0" y="0" width="552" height="3" rx="1.5" fill="#F59E0B"/>
 
-      <text x="22" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#94A3B8" letter-spacing="0.8">
-        REPOSITORY &amp; CONTRIBUTION METRICS
+      <text x="24" y="28" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FBBF24" letter-spacing="0.9">
+        01 // REPOSITORY, COMMIT &amp; RUNTIME FOOTPRINT
       </text>
 
-      <!-- Stat 1 -->
-      <g transform="translate(22, 52)">
-        <rect x="0" y="0" width="160" height="84" rx="7" fill="#0F172A" stroke="#1E293B">
-          <animate attributeName="stroke" values="#1E293B;#0EA5E9;#1E293B" dur="4s" begin="0s" repeatCount="indefinite"/>
+      <!-- KPI Box 1 -->
+      <g transform="translate(24, 46)">
+        <rect x="0" y="0" width="160" height="86" rx="7" fill="#0E0E12" stroke="#27272A">
+          <animate attributeName="stroke" values="#27272A;#F59E0B;#27272A" dur="4.2s" begin="0s" repeatCount="indefinite"/>
         </rect>
-        <text x="80" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="23" font-weight="800" fill="#38BDF8">11,384</text>
-        <text x="80" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Total Contributions</text>
-        <text x="80" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">11,229 in Last 12 Mos</text>
+        <text x="80" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="23" font-weight="800" fill="#FBBF24">11,380+</text>
+        <text x="80" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="700" fill="#E4E4E7">Code Contributions</text>
+        <text x="80" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#71717A">Production Engineering</text>
       </g>
 
-      <!-- Stat 2 -->
-      <g transform="translate(194, 52)">
-        <rect x="0" y="0" width="160" height="84" rx="7" fill="#0F172A" stroke="#1E293B">
-          <animate attributeName="stroke" values="#1E293B;#6366F1;#1E293B" dur="4s" begin="1.3s" repeatCount="indefinite"/>
+      <!-- KPI Box 2 -->
+      <g transform="translate(196, 46)">
+        <rect x="0" y="0" width="160" height="86" rx="7" fill="#0E0E12" stroke="#27272A">
+          <animate attributeName="stroke" values="#27272A;#F97316;#27272A" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
         </rect>
-        <text x="80" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="23" font-weight="800" fill="#818CF8">66</text>
-        <text x="80" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Total Repositories</text>
-        <text x="80" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">Full-Stack &amp; AI</text>
+        <text x="80" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="23" font-weight="800" fill="#FB923C">79</text>
+        <text x="80" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="700" fill="#E4E4E7">Engineered Repos</text>
+        <text x="80" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#71717A">Web, Systems &amp; AI</text>
       </g>
 
-      <!-- Stat 3 -->
-      <g transform="translate(366, 52)">
-        <rect x="0" y="0" width="160" height="84" rx="7" fill="#0F172A" stroke="#1E293B">
-          <animate attributeName="stroke" values="#1E293B;#10B981;#1E293B" dur="4s" begin="2.6s" repeatCount="indefinite"/>
+      <!-- KPI Box 3 -->
+      <g transform="translate(368, 46)">
+        <rect x="0" y="0" width="160" height="86" rx="7" fill="#0E0E12" stroke="#27272A">
+          <animate attributeName="stroke" values="#27272A;#10B981;#27272A" dur="4.2s" begin="2.8s" repeatCount="indefinite"/>
         </rect>
-        <text x="80" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="23" font-weight="800" fill="#10B981">34 Days</text>
-        <text x="80" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Peak Commit Streak</text>
-        <text x="80" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">22d Active Streak</text>
+        <text x="80" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="23" font-weight="800" fill="#34D399">11 Langs</text>
+        <text x="80" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="700" fill="#E4E4E7">Polyglot Stack</text>
+        <text x="80" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#71717A">TS · Go · Rust · Py · PHP</text>
       </g>
 
-      <!-- Language Distribution Bar across 66 Repos -->
-      <text x="22" y="164" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#94A3B8" letter-spacing="0.6">
-        CODEBASE DISTRIBUTION BY PRIMARY LANGUAGE (66 REPOSITORIES)
+      <!-- Stacked Language Allocation Bar -->
+      <text x="24" y="160" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" fill="#A1A1AA" letter-spacing="0.7">
+        PRIMARY LANGUAGE DISTRIBUTION ACROSS 79 REPOSITORIES
       </text>
 
-      <!-- Multi-Segment Stacked Bar with Animated Shimmer Sweep -->
-      <g transform="translate(22, 176)" clip-path="url(#barClip)">
-        <rect x="0" y="0" width="121" height="12" rx="3" fill="#3572A5"/>
-        <rect x="123" y="0" width="171" height="12" fill="#6366F1"/>
-        <rect x="296" y="0" width="126" height="12" fill="#38BDF8"/>
-        <rect x="424" y="0" width="50" height="12" fill="#00ADD8"/>
-        <rect x="476" y="0" width="28" height="12" rx="3" fill="#10B981"/>
-        <!-- Animated Shimmer Highlight -->
-        <rect x="-120" y="0" width="120" height="12" fill="url(#shimmerGrad)">
-          <animate attributeName="x" values="-120;520" dur="3.2s" repeatCount="indefinite"/>
+      <g transform="translate(24, 172)" clip-path="url(#stackBarClip)">
+        <!-- TS/JS 33% (166px), PHP/Laravel 32% (161px), Python/AI 19% (96px), Go & Rust 9% (45px), Mobile/C++ 7% (36px) -->
+        <rect x="0" y="0" width="164" height="14" fill="#F59E0B"/>
+        <rect x="166" y="0" width="159" height="14" fill="#F43F5E"/>
+        <rect x="327" y="0" width="94" height="14" fill="#22D3EE"/>
+        <rect x="423" y="0" width="45" height="14" fill="#F97316"/>
+        <rect x="470" y="0" width="34" height="14" fill="#10B981"/>
+        <!-- Animated Shimmer -->
+        <rect x="-120" y="0" width="120" height="14" fill="url(#barShimmer)">
+          <animate attributeName="x" values="-120;520" dur="3.4s" repeatCount="indefinite"/>
         </rect>
       </g>
 
-      <!-- Language Legend Row 1 -->
-      <g transform="translate(22, 208)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#CBD5E1">
-        <circle cx="6" cy="-4" r="4" fill="#6366F1"/>
-        <text x="16" y="0">PHP &amp; Laravel (34%)</text>
+      <!-- Legend Row 1 -->
+      <g transform="translate(24, 210)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.3" fill="#D4D4D8">
+        <rect x="0" y="-8" width="8" height="8" rx="2" fill="#F59E0B"/>
+        <text x="14" y="0">TypeScript &amp; JS (33%)</text>
 
-        <circle cx="176" cy="-4" r="4" fill="#38BDF8"/>
-        <text x="186" y="0">TypeScript / JS (25%)</text>
+        <rect x="180" y="-8" width="8" height="8" rx="2" fill="#F43F5E"/>
+        <text x="194" y="0">PHP &amp; Laravel 12 (32%)</text>
 
-        <circle cx="356" cy="-4" r="4" fill="#3572A5"/>
-        <text x="366" y="0">Python &amp; AI (24%)</text>
+        <rect x="366" y="-8" width="8" height="8" rx="2" fill="#22D3EE"/>
+        <text x="380" y="0">Python &amp; AI (19%)</text>
       </g>
 
-      <!-- Language Legend Row 2 -->
-      <g transform="translate(22, 228)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#CBD5E1">
-        <circle cx="6" cy="-4" r="4" fill="#00ADD8"/>
-        <text x="16" y="0">Go / Golang (10%)</text>
+      <!-- Legend Row 2 -->
+      <g transform="translate(24, 234)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.3" fill="#D4D4D8">
+        <rect x="0" y="-8" width="8" height="8" rx="2" fill="#F97316"/>
+        <text x="14" y="0">Go &amp; Rust Systems (9%)</text>
 
-        <circle cx="176" cy="-4" r="4" fill="#10B981"/>
-        <text x="186" y="0">Flutter / Swift / C++ (7%)</text>
+        <rect x="180" y="-8" width="8" height="8" rx="2" fill="#10B981"/>
+        <text x="194" y="0">Flutter · Swift · C++ (7%)</text>
       </g>
+
+      <!-- Sub-caption -->
+      <text x="24" y="257" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#71717A">
+        Includes Open-Source Rust Agentic CLI, Go Concurrent Bots, Enterprise SaaS &amp; Hybrid RAG Engines
+      </text>
     </g>
 
-    <!-- ================= RIGHT PANEL: 52-WEEK CONTRIBUTION VELOCITY CHART (x: 608..1164) ================= -->
-    <g transform="translate(608, 66)">
-      <rect x="0" y="0" width="556" height="246" rx="10" fill="url(#panelBg)" stroke="#1E293B" stroke-width="1.2"/>
-      <rect x="0" y="0" width="556" height="3" rx="1.5" fill="#818CF8"/>
+    <!-- ================= RIGHT BENTO: ENGINEERING DELIVERY & VELOCITY CURVE (x: 608..1168) ================= -->
+    <g transform="translate(608, 58)">
+      <rect x="0" y="0" width="560" height="274" rx="10" fill="url(#bentoSurface)" stroke="#27272A" stroke-width="1.2"/>
+      <rect x="0" y="0" width="560" height="3" rx="1.5" fill="#10B981"/>
 
-      <text x="22" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#94A3B8" letter-spacing="0.8">
-        ANNUAL CONTRIBUTION VELOCITY (11,229 COMMITS &amp; PRs)
+      <text x="24" y="28" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#34D399" letter-spacing="0.9">
+        02 // CONTINUOUS DELIVERY &amp; SYSTEM RELEASE CADENCE
       </text>
-      <text x="534" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#10B981">
-        PEAK: 2,934 / WK
+      <text x="536" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#F59E0B">
+        ACTIVE · MULTI-CLUSTER
       </text>
 
-      <!-- Chart Grid Lines -->
-      <g stroke="#1E293B" stroke-width="1" stroke-dasharray="3 3">
-        <line x1="24" y1="60" x2="532" y2="60"/>
-        <line x1="24" y1="106" x2="532" y2="106"/>
-        <line x1="24" y1="152" x2="532" y2="152"/>
-        <line x1="24" y1="198" x2="532" y2="198"/>
+      <!-- Horizontal Reference Grid -->
+      <g stroke="#27272A" stroke-width="1" stroke-dasharray="3 3">
+        <line x1="24" y1="62" x2="536" y2="62"/>
+        <line x1="24" y1="106" x2="536" y2="106"/>
+        <line x1="24" y1="150" x2="536" y2="150"/>
+        <line x1="24" y1="194" x2="536" y2="194"/>
       </g>
 
-      <!-- Area, Base Curve & Animated Laser Stream -->
-      <path class="vel-area" d="M 24 198 L 24 194 L 50 195 L 76 190 L 102 186 L 128 178 L 154 166 L 180 158 L 206 164 L 232 145 L 258 160 L 284 152 L 310 168 L 336 174 L 362 62 L 386 98 L 410 92 L 434 84 L 458 135 L 482 118 L 506 132 L 532 124 L 532 198 Z" fill="url(#chartFill)"/>
+      <!-- Smooth Velocity Curve & Area -->
+      <path class="trace-fill" d="M 24 194 L 24 184 L 52 182 L 80 175 L 108 168 L 136 160 L 164 148 L 192 154 L 220 136 L 248 144 L 276 128 L 304 134 L 332 96 L 360 66 L 388 86 L 416 78 L 444 92 L 472 74 L 504 68 L 536 58 L 536 194 Z" fill="url(#velAreaGrad)"/>
 
-      <path d="M 24 194 L 50 195 L 76 190 L 102 186 L 128 178 L 154 166 L 180 158 L 206 164 L 232 145 L 258 160 L 284 152 L 310 168 L 336 174 L 362 62 L 386 98 L 410 92 L 434 84 L 458 135 L 482 118 L 506 132 L 532 124" fill="none" stroke="url(#chartStroke)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 24 184 L 52 182 L 80 175 L 108 168 L 136 160 L 164 148 L 192 154 L 220 136 L 248 144 L 276 128 L 304 134 L 332 96 L 360 66 L 388 86 L 416 78 L 444 92 L 472 74 L 504 68 L 536 58" fill="none" stroke="url(#velLineGrad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 
-      <path class="vel-stream" d="M 24 194 L 50 195 L 76 190 L 102 186 L 128 178 L 154 166 L 180 158 L 206 164 L 232 145 L 258 160 L 284 152 L 310 168 L 336 174 L 362 62 L 386 98 L 410 92 L 434 84 L 458 135 L 482 118 L 506 132 L 532 124" fill="none" stroke="#E0F2FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="trace-beam" d="M 24 184 L 52 182 L 80 175 L 108 168 L 136 160 L 164 148 L 192 154 L 220 136 L 248 144 L 276 128 L 304 134 L 332 96 L 360 66 L 388 86 L 416 78 L 444 92 L 472 74 L 504 68 L 536 58" fill="none" stroke="#FEF3C7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 
-      <!-- Animated Tracer Particle Traveling Along the Velocity Curve -->
-      <circle r="5" fill="#38BDF8" opacity="0.35">
-        <animateMotion dur="5s" repeatCount="indefinite" path="M 24 194 L 50 195 L 76 190 L 102 186 L 128 178 L 154 166 L 180 158 L 206 164 L 232 145 L 258 160 L 284 152 L 310 168 L 336 174 L 362 62 L 386 98 L 410 92 L 434 84 L 458 135 L 482 118 L 506 132 L 532 124"/>
+      <!-- Traveling Telemetry Particle -->
+      <circle r="5.5" fill="#F59E0B" opacity="0.35">
+        <animateMotion dur="4.8s" repeatCount="indefinite" path="M 24 184 L 52 182 L 80 175 L 108 168 L 136 160 L 164 148 L 192 154 L 220 136 L 248 144 L 276 128 L 304 134 L 332 96 L 360 66 L 388 86 L 416 78 L 444 92 L 472 74 L 504 68 L 536 58"/>
       </circle>
       <circle r="2.5" fill="#FFFFFF">
-        <animateMotion dur="5s" repeatCount="indefinite" path="M 24 194 L 50 195 L 76 190 L 102 186 L 128 178 L 154 166 L 180 158 L 206 164 L 232 145 L 258 160 L 284 152 L 310 168 L 336 174 L 362 62 L 386 98 L 410 92 L 434 84 L 458 135 L 482 118 L 506 132 L 532 124"/>
+        <animateMotion dur="4.8s" repeatCount="indefinite" path="M 24 184 L 52 182 L 80 175 L 108 168 L 136 160 L 164 148 L 192 154 L 220 136 L 248 144 L 276 128 L 304 134 L 332 96 L 360 66 L 388 86 L 416 78 L 444 92 L 472 74 L 504 68 L 536 58"/>
       </circle>
 
-      <!-- Key Highlight Nodes with Radar Ping on Peak & Current -->
-      <circle cx="232" cy="145" r="3.5" fill="#38BDF8"/>
-
-      <!-- Peak Node Radar Ping -->
-      <circle cx="362" cy="62" r="4.5" fill="none" stroke="#38BDF8" stroke-width="1.5">
-        <animate attributeName="r" values="4.5;14" dur="2s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.8;0" dur="2s" repeatCount="indefinite"/>
+      <!-- Milestone Nodes -->
+      <circle cx="220" cy="136" r="3.5" fill="#F59E0B"/>
+      <circle cx="360" cy="66" r="4.5" fill="none" stroke="#F97316" stroke-width="1.5">
+        <animate attributeName="r" values="4.5;13" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.85;0" dur="2s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="362" cy="62" r="4.5" fill="#38BDF8" stroke="#090D16" stroke-width="1.5"/>
+      <circle cx="360" cy="66" r="4.2" fill="#F97316" stroke="#0B0B0E" stroke-width="1.5"/>
 
-      <circle cx="434" cy="84" r="4" fill="#818CF8" stroke="#090D16" stroke-width="1.5"/>
-      <circle cx="482" cy="118" r="3.5" fill="#38BDF8"/>
-
-      <!-- Current Q4 Node Radar Ping -->
-      <circle cx="532" cy="124" r="4" fill="none" stroke="#10B981" stroke-width="1.5">
-        <animate attributeName="r" values="4;12" dur="2s" begin="1s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.8;0" dur="2s" begin="1s" repeatCount="indefinite"/>
+      <circle cx="536" cy="58" r="4.5" fill="none" stroke="#10B981" stroke-width="1.5">
+        <animate attributeName="r" values="4.5;13" dur="2s" begin="1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.85;0" dur="2s" begin="1s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="532" cy="124" r="4" fill="#10B981"/>
+      <circle cx="536" cy="58" r="4.2" fill="#10B981"/>
 
-      <!-- X-Axis Labels -->
-      <g transform="translate(0, 222)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748B">
-        <text x="24" y="0">Q1 (Nov-Jan)</text>
-        <text x="165" y="0">Q2 (Feb-Apr)</text>
-        <text x="315" y="0">Q3 Sprint Peak</text>
-        <text x="532" y="0" text-anchor="end">Q4 (Current)</text>
+      <!-- Timeline Milestones -->
+      <g transform="translate(0, 214)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#71717A">
+        <text x="24" y="0">Enterprise SaaS</text>
+        <text x="172" y="0">Hybrid RAG &amp; CV</text>
+        <text x="318" y="0">Cloud DevOps &amp; Go</text>
+        <text x="536" y="0" text-anchor="end" fill="#34D399">Rust &amp; Agentic CLI</text>
+      </g>
+
+      <!-- Bottom Domain Chips inside Right Bento -->
+      <g transform="translate(24, 232)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="600">
+        <rect x="0" y="0" width="122" height="24" rx="4" fill="#0E0E12" stroke="#27272A"/>
+        <text x="61" y="15.5" text-anchor="middle" fill="#FBBF24">SaaS · ERP · LMS</text>
+
+        <rect x="130" y="0" width="126" height="24" rx="4" fill="#0E0E12" stroke="#27272A"/>
+        <text x="193" y="15.5" text-anchor="middle" fill="#FB923C">Go · Rust Runtimes</text>
+
+        <rect x="264" y="0" width="122" height="24" rx="4" fill="#0E0E12" stroke="#27272A"/>
+        <text x="325" y="15.5" text-anchor="middle" fill="#22D3EE">LLM · RAG · Vision</text>
+
+        <rect x="394" y="0" width="118" height="24" rx="4" fill="#0E0E12" stroke="#27272A"/>
+        <text x="453" y="15.5" text-anchor="middle" fill="#34D399">K8s · VPS · CI/CD</text>
       </g>
     </g>
+
+    <!-- Outer Border & Top Laser -->
+    <rect x="1" y="1" width="1198" height="354" rx="12" fill="none" stroke="#27272A" stroke-width="1.5"/>
+    <rect x="-280" y="0.5" width="280" height="2" fill="url(#telSweep)">
+      <animate attributeName="x" values="-280;1200" dur="6.2s" repeatCount="indefinite"/>
+    </rect>
   </g>
 </svg>

@@ -1,317 +1,392 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 464" width="100%" height="100%">
   <defs>
     <style>
-      @keyframes pulseGlow {
-        0%, 100% { opacity: 0.10; }
-        50% { opacity: 0.22; }
+      @keyframes ambientBreath {
+        0%, 100% { opacity: 0.14; }
+        50% { opacity: 0.28; }
       }
       @keyframes cursorBlink {
-        0%, 49% { opacity: 1; }
+        0%, 48% { opacity: 1; }
         50%, 100% { opacity: 0; }
       }
-      @keyframes scanlineMove {
+      @keyframes scanSweep {
         0% { transform: translateY(0px); opacity: 0; }
-        15% { opacity: 0.35; }
-        85% { opacity: 0.35; }
-        100% { transform: translateY(290px); opacity: 0; }
+        12% { opacity: 0.45; }
+        88% { opacity: 0.45; }
+        100% { transform: translateY(336px); opacity: 0; }
       }
-      @keyframes barLoad1 {
-        0%, 100% { width: 92px; }
-        50% { width: 115px; }
+      @keyframes dashStream {
+        to { stroke-dashoffset: -28; }
       }
-      @keyframes barLoad2 {
-        0%, 100% { width: 104px; }
-        50% { width: 82px; }
-      }
-      @keyframes barLoad3 {
-        0%, 100% { width: 88px; }
-        50% { width: 112px; }
-      }
-      @keyframes barLoad4 {
+      @keyframes meter1 {
         0%, 100% { width: 108px; }
-        50% { width: 94px; }
+        50% { width: 122px; }
       }
-      @keyframes dashFlow {
-        to { stroke-dashoffset: -24; }
+      @keyframes meter2 {
+        0%, 100% { width: 114px; }
+        50% { width: 96px; }
       }
-      .glow-1 { animation: pulseGlow 4s ease-in-out infinite; }
-      .glow-2 { animation: pulseGlow 5s ease-in-out infinite 2s; }
-      .cursor { animation: cursorBlink 1s infinite; }
-      .scanline { animation: scanlineMove 5s linear infinite; }
-      .flow-line { stroke-dasharray: 6 6; animation: dashFlow 1.2s linear infinite; }
-      .bar-1 { animation: barLoad1 3s ease-in-out infinite; }
-      .bar-2 { animation: barLoad2 3.4s ease-in-out infinite; }
-      .bar-3 { animation: barLoad3 2.6s ease-in-out infinite; }
-      .bar-4 { animation: barLoad4 3.8s ease-in-out infinite; }
+      @keyframes meter3 {
+        0%, 100% { width: 120px; }
+        50% { width: 106px; }
+      }
+      @keyframes meter4 {
+        0%, 100% { width: 116px; }
+        50% { width: 124px; }
+      }
+      .ambient-a { animation: ambientBreath 4.8s ease-in-out infinite; }
+      .ambient-b { animation: ambientBreath 5.6s ease-in-out infinite 2.2s; }
+      .term-cursor { animation: cursorBlink 1s infinite; }
+      .term-scan { animation: scanSweep 5.5s linear infinite; }
+      .bus-line { stroke-dasharray: 5 5; animation: dashStream 1.1s linear infinite; }
+      .m-bar-1 { animation: meter1 3.2s ease-in-out infinite; }
+      .m-bar-2 { animation: meter2 3.6s ease-in-out infinite; }
+      .m-bar-3 { animation: meter3 2.9s ease-in-out infinite; }
+      .m-bar-4 { animation: meter4 3.4s ease-in-out infinite; }
     </style>
 
-    <linearGradient id="bgMain" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060911"/>
-      <stop offset="50%" stop-color="#0B1120"/>
-      <stop offset="100%" stop-color="#070B14"/>
+    <!-- Obsidian & Carbon Surfaces -->
+    <linearGradient id="obsidianBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="50%" stop-color="#0D0D11"/>
+      <stop offset="100%" stop-color="#09090B"/>
     </linearGradient>
 
-    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="headerBarBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#121216"/>
+      <stop offset="50%" stop-color="#16161C"/>
+      <stop offset="100%" stop-color="#121216"/>
+    </linearGradient>
+
+    <linearGradient id="tileBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141419"/>
+      <stop offset="100%" stop-color="#0C0C0F"/>
+    </linearGradient>
+
+    <linearGradient id="consoleBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111115"/>
+      <stop offset="100%" stop-color="#0A0A0D"/>
+    </linearGradient>
+
+    <!-- Typography & Specular Gradients -->
+    <linearGradient id="heroNameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="70%" stop-color="#F1F5F9"/>
-      <stop offset="100%" stop-color="#94A3B8"/>
+      <stop offset="68%" stop-color="#F4F4F5"/>
+      <stop offset="100%" stop-color="#A1A1AA"/>
     </linearGradient>
 
-    <linearGradient id="laserBeam" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1"/>
-      <stop offset="80%" stop-color="#818CF8" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    <linearGradient id="amberLaser" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#F59E0B" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#F97316" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#111827" stop-opacity="0.92"/>
-      <stop offset="100%" stop-color="#090D16" stop-opacity="0.96"/>
+    <linearGradient id="scanLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="termGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#080C14"/>
-    </linearGradient>
-
-    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
-    </linearGradient>
-
-    <radialGradient id="ambientGlow1" cx="20%" cy="15%" r="50%">
-      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#060911" stop-opacity="0"/>
+    <radialGradient id="amberGlow" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#EA580C" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="ambientGlow2" cx="82%" cy="55%" r="45%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#060911" stop-opacity="0"/>
+    <radialGradient id="emeraldGlow" cx="84%" cy="72%" r="45%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.75"/>
+      <stop offset="60%" stop-color="#06B6D4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
     </radialGradient>
 
-    <pattern id="engGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45"/>
+    <!-- Precision Dot & Crosshair Blueprint Pattern -->
+    <pattern id="carbonDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.85" fill="#27272A"/>
     </pattern>
 
-    <clipPath id="bannerClip">
-      <rect width="1200" height="430" rx="14"/>
+    <pattern id="macroGrid" width="96" height="96" patternUnits="userSpaceOnUse">
+      <path d="M 96 0 L 0 0 0 96" fill="none" stroke="#27272A" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+
+    <clipPath id="heroFrame">
+      <rect width="1200" height="464" rx="14"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#bannerClip)">
-    <!-- Base Canvas -->
-    <rect width="1200" height="430" rx="14" fill="url(#bgMain)"/>
-    <rect width="1200" height="430" rx="14" fill="url(#engGrid)"/>
-    <rect class="glow-1" width="1200" height="430" rx="14" fill="url(#ambientGlow1)"/>
-    <rect class="glow-2" width="1200" height="430" rx="14" fill="url(#ambientGlow2)"/>
+  <g clip-path="url(#heroFrame)">
+    <!-- Base Obsidian Canvas -->
+    <rect width="1200" height="464" rx="14" fill="url(#obsidianBg)"/>
+    <rect width="1200" height="464" rx="14" fill="url(#carbonDots)"/>
+    <rect width="1200" height="464" rx="14" fill="url(#macroGrid)"/>
+    <rect class="ambient-a" width="1200" height="464" rx="14" fill="url(#amberGlow)"/>
+    <rect class="ambient-b" width="1200" height="464" rx="14" fill="url(#emeraldGlow)"/>
 
-    <!-- Background Animated Circuit Stream between Left & Right Columns -->
-    <g opacity="0.35">
-      <path class="flow-line" d="M 650 140 L 692 140" stroke="#38BDF8" stroke-width="1.5" fill="none"/>
-      <path class="flow-line" d="M 650 232 L 692 232" stroke="#818CF8" stroke-width="1.5" fill="none"/>
-      <path class="flow-line" d="M 650 324 L 692 324" stroke="#10B981" stroke-width="1.5" fill="none"/>
+    <!-- Top Executive Telemetry Ribbon -->
+    <rect x="0" y="0" width="1200" height="42" fill="url(#headerBarBg)"/>
+    <line x1="0" y1="42" x2="1200" y2="42" stroke="#27272A" stroke-width="1"/>
+
+    <!-- Top Ribbon Left: Live Beacon & System Classification -->
+    <circle cx="32" cy="21" r="4" fill="#10B981">
+      <animate attributeName="r" values="4;11" dur="1.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0" dur="1.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="32" cy="21" r="4" fill="#10B981"/>
+    <text x="46" y="25" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#E4E4E7" letter-spacing="1.4">
+      FAJRIAG // EXECUTIVE SYSTEMS ARCHITECTURE PORTFOLIO
+    </text>
+
+    <!-- Top Ribbon Right: Node Status Badges -->
+    <g transform="translate(812, 10)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600">
+      <rect x="0" y="0" width="164" height="22" rx="4" fill="#18181B" stroke="#27272A"/>
+      <circle cx="13" cy="11" r="3" fill="#F59E0B"/>
+      <text x="23" y="14.5" fill="#D4D4D8">STACK: TS · GO · RUST</text>
+
+      <rect x="174" y="0" width="182" height="22" rx="4" fill="#18181B" stroke="#27272A"/>
+      <circle cx="187" cy="11" r="3" fill="#10B981"/>
+      <text x="197" y="14.5" fill="#34D399">CLUSTER: 99.9% ONLINE</text>
     </g>
 
-    <!-- Outer Precision Border -->
-    <rect x="1" y="1" width="1198" height="428" rx="13" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+    <!-- Data Bus Conduits Connecting Identity Deck to Runtime Console -->
+    <g opacity="0.45">
+      <path class="bus-line" d="M 658 164 L 696 164" stroke="#F59E0B" stroke-width="1.5" fill="none"/>
+      <path class="bus-line" d="M 658 256 L 696 256" stroke="#22D3EE" stroke-width="1.5" fill="none"/>
+      <path class="bus-line" d="M 658 348 L 696 348" stroke="#10B981" stroke-width="1.5" fill="none"/>
+    </g>
 
-    <!-- Animated Sweeping Laser Highlight on Top Border -->
-    <rect x="-320" y="0.5" width="320" height="2.5" fill="url(#laserBeam)">
-      <animate attributeName="x" values="-320;1200;-320" dur="7s" repeatCount="indefinite"/>
-    </rect>
+    <!-- ================= LEFT DECK: EXECUTIVE IDENTITY & BENTO KPIs (x: 36..660) ================= -->
 
-    <!-- ================= LEFT COLUMN: EXECUTIVE IDENTITY & KPI METRICS (x: 44..660) ================= -->
-
-    <!-- Top Status Badge with Expanding Radar Ping -->
-    <g transform="translate(44, 34)">
-      <rect x="0" y="0" width="510" height="28" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
-      <circle cx="16" cy="14" r="4" fill="#10B981">
-        <animate attributeName="r" values="4;11" dur="1.8s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.7;0" dur="1.8s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="16" cy="14" r="4" fill="#10B981"/>
-      <text x="30" y="18" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="600" fill="#94A3B8" letter-spacing="0.8">
-        FULL-STACK · AI SYSTEMS · DEVOPS &amp; CLOUD INFRASTRUCTURE
+    <!-- Eyebrow Pill -->
+    <g transform="translate(36, 62)">
+      <rect x="0" y="0" width="388" height="26" rx="5" fill="#141418" stroke="#3F3F46" stroke-width="1"/>
+      <rect x="0" y="0" width="4" height="26" rx="2" fill="#F59E0B"/>
+      <text x="16" y="17" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FBBF24" letter-spacing="0.9">
+        CODE-TO-CLOUD · AGENTIC AI · SYSTEMS ENGINEERING
       </text>
     </g>
 
-    <!-- Full Name -->
-    <text x="44" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.6">
+    <!-- Executive Name -->
+    <text x="36" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="41" font-weight="800" fill="url(#heroNameGrad)" letter-spacing="-0.8">
       Fajri Abdurahman Ghurri
     </text>
 
-    <!-- Primary Engineering Title + Inline Stack via tspan -->
-    <text x="44" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#38BDF8">
-      Full-Stack, AI Systems &amp; DevOps Engineer
-      <tspan dx="8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" font-weight="500" fill="#64748B">// TS · Go · Laravel · Docker</tspan>
+    <!-- Primary Engineering Role Title -->
+    <text x="36" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="16.5" font-weight="700" fill="#F59E0B">
+      Full-Stack, Agentic AI &amp; DevOps Systems Engineer
     </text>
 
-    <!-- Executive Summary Text -->
-    <text x="44" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">
-      Engineering scalable Full-Stack Web &amp; Mobile platforms, production AI/RAG pipelines,
+    <!-- Crisp 2-Line Value Proposition -->
+    <text x="36" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13.2" fill="#A1A1AA">
+      Architecting enterprise web &amp; mobile platforms, high-concurrency Go &amp; Rust runtimes,
     </text>
-    <text x="44" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">
-      high-concurrency Go backends, and automated DevOps &amp; Cloud server infrastructure.
+    <text x="36" y="215" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13.2" fill="#A1A1AA">
+      autonomous LLM/RAG &amp; Agentic CLI systems, and zero-downtime cloud infrastructure.
     </text>
 
-    <!-- Architectural Domain Tags with Subtle Animated Border Pulse -->
-    <g transform="translate(44, 218)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="600">
-      <rect x="0" y="0" width="150" height="28" rx="5" fill="#0F172A" stroke="#0EA5E9" stroke-width="1">
-        <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3s" begin="0s" repeatCount="indefinite"/>
+    <!-- 5 Domain Architecture Pills -->
+    <g transform="translate(36, 236)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="700">
+      <!-- Pill 1 -->
+      <rect x="0" y="0" width="132" height="27" rx="5" fill="#141418" stroke="#F59E0B" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3.2s" begin="0s" repeatCount="indefinite"/>
       </rect>
-      <text x="75" y="18" text-anchor="middle" fill="#38BDF8">Full-Stack Web/App</text>
+      <text x="66" y="17.5" text-anchor="middle" fill="#FBBF24">Next.js · Flutter</text>
 
-      <rect x="158" y="0" width="146" height="28" rx="5" fill="#0F172A" stroke="#6366F1" stroke-width="1">
-        <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3s" begin="0.75s" repeatCount="indefinite"/>
+      <!-- Pill 2 -->
+      <rect x="140" y="0" width="122" height="27" rx="5" fill="#141418" stroke="#F97316" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3.2s" begin="0.6s" repeatCount="indefinite"/>
       </rect>
-      <text x="231" y="18" text-anchor="middle" fill="#818CF8">Go &amp; Laravel API</text>
+      <text x="201" y="17.5" text-anchor="middle" fill="#FB923C">Go · Rust CLI</text>
 
-      <rect x="312" y="0" width="146" height="28" rx="5" fill="#0F172A" stroke="#A855F7" stroke-width="1">
-        <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+      <!-- Pill 3 -->
+      <rect x="270" y="0" width="132" height="27" rx="5" fill="#141418" stroke="#22D3EE" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3.2s" begin="1.2s" repeatCount="indefinite"/>
       </rect>
-      <text x="385" y="18" text-anchor="middle" fill="#A78BFA">GenAI · LLM · RAG</text>
+      <text x="336" y="17.5" text-anchor="middle" fill="#22D3EE">Agentic AI · RAG</text>
 
-      <rect x="466" y="0" width="150" height="28" rx="5" fill="#0F172A" stroke="#10B981" stroke-width="1">
-        <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3s" begin="2.25s" repeatCount="indefinite"/>
+      <!-- Pill 4 -->
+      <rect x="410" y="0" width="104" height="27" rx="5" fill="#141418" stroke="#F43F5E" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3.2s" begin="1.8s" repeatCount="indefinite"/>
       </rect>
-      <text x="541" y="18" text-anchor="middle" fill="#34D399">DevOps &amp; Cloud</text>
+      <text x="462" y="17.5" text-anchor="middle" fill="#FB7185">Laravel 12</text>
+
+      <!-- Pill 5 -->
+      <rect x="522" y="0" width="102" height="27" rx="5" fill="#141418" stroke="#10B981" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3.2s" begin="2.4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="573" y="17.5" text-anchor="middle" fill="#34D399">Docker · K8s</text>
     </g>
 
-    <!-- 4 KPI Engineering Metric Cards with Live Animated Telemetry Bars -->
-    <g transform="translate(44, 266)">
-      <!-- Card 1 -->
-      <rect x="0" y="0" width="145" height="122" rx="8" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1"/>
-      <rect x="0" y="0" width="145" height="2.5" rx="1" fill="#38BDF8"/>
-      <text x="14" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="800" fill="#F8FAFC">11,380+</text>
-      <text x="14" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#CBD5E1">Contributions</text>
-      <text x="14" y="73" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748B">Full-Stack, AI &amp;</text>
-      <text x="14" y="87" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748B">DevOps Delivery</text>
-      <rect x="14" y="102" width="117" height="4" rx="2" fill="#1E293B"/>
-      <rect class="bar-1" x="14" y="102" width="102" height="4" rx="2" fill="#38BDF8"/>
+    <!-- 4 Bento KPI Metric Modules -->
+    <g transform="translate(36, 284)">
+      <!-- Bento 1: Repositories -->
+      <rect x="0" y="0" width="148" height="146" rx="9" fill="url(#tileBg)" stroke="#27272A" stroke-width="1.2"/>
+      <rect x="14" y="14" width="32" height="3" rx="1.5" fill="#F59E0B"/>
+      <text x="14" y="50" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="25" font-weight="800" fill="#FAFAFA">79</text>
+      <text x="14" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700" fill="#E4E4E7">Engineered Repos</text>
+      <text x="14" y="91" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#71717A">SaaS, Agentic CLI,</text>
+      <text x="14" y="106" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#71717A">APIs &amp; AI Engines</text>
+      <rect x="14" y="124" width="120" height="4" rx="2" fill="#27272A"/>
+      <rect class="m-bar-1" x="14" y="124" width="108" height="4" rx="2" fill="#F59E0B"/>
 
-      <!-- Card 2 -->
-      <rect x="157" y="0" width="145" height="122" rx="8" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1"/>
-      <rect x="157" y="0" width="145" height="2.5" rx="1" fill="#6366F1"/>
-      <text x="171" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="800" fill="#F8FAFC">66</text>
-      <text x="171" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#CBD5E1">Engineered Repos</text>
-      <text x="171" y="73" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748B">SaaS, APIs, Cloud</text>
-      <text x="171" y="87" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748B">&amp; AI Systems</text>
-      <rect x="171" y="102" width="117" height="4" rx="2" fill="#1E293B"/>
-      <rect class="bar-2" x="171" y="102" width="96" height="4" rx="2" fill="#6366F1"/>
+      <!-- Bento 2: Contributions -->
+      <rect x="158" y="0" width="148" height="146" rx="9" fill="url(#tileBg)" stroke="#27272A" stroke-width="1.2"/>
+      <rect x="172" y="14" width="32" height="3" rx="1.5" fill="#F97316"/>
+      <text x="172" y="50" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="25" font-weight="800" fill="#FAFAFA">11,380+</text>
+      <text x="172" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700" fill="#E4E4E7">Contributions</text>
+      <text x="172" y="91" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#71717A">Verified Production</text>
+      <text x="172" y="106" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#71717A">Engineering Velocity</text>
+      <rect x="172" y="124" width="120" height="4" rx="2" fill="#27272A"/>
+      <rect class="m-bar-2" x="172" y="124" width="114" height="4" rx="2" fill="#F97316"/>
 
-      <!-- Card 3 -->
-      <rect x="314" y="0" width="145" height="122" rx="8" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1"/>
-      <rect x="314" y="0" width="145" height="2.5" rx="1" fill="#A855F7"/>
-      <text x="328" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="800" fill="#F8FAFC">99.9%</text>
-      <text x="328" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#CBD5E1">Infra &amp; API SLA</text>
-      <text x="328" y="73" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748B">Docker, CI/CD &amp;</text>
-      <text x="328" y="87" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748B">Go Worker Pools</text>
-      <rect x="328" y="102" width="117" height="4" rx="2" fill="#1E293B"/>
-      <rect class="bar-3" x="328" y="102" width="100" height="4" rx="2" fill="#A855F7"/>
+      <!-- Bento 3: Production SLA -->
+      <rect x="316" y="0" width="148" height="146" rx="9" fill="url(#tileBg)" stroke="#27272A" stroke-width="1.2"/>
+      <rect x="330" y="14" width="32" height="3" rx="1.5" fill="#22D3EE"/>
+      <text x="330" y="50" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="25" font-weight="800" fill="#FAFAFA">99.9%</text>
+      <text x="330" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700" fill="#E4E4E7">Infra &amp; API SLA</text>
+      <text x="330" y="91" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#71717A">Go/Rust Runtimes</text>
+      <text x="330" y="106" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#71717A">&amp; Automated CI/CD</text>
+      <rect x="330" y="124" width="120" height="4" rx="2" fill="#27272A"/>
+      <rect class="m-bar-3" x="330" y="124" width="116" height="4" rx="2" fill="#22D3EE"/>
 
-      <!-- Card 4 -->
-      <rect x="471" y="0" width="145" height="122" rx="8" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1"/>
-      <rect x="471" y="0" width="145" height="2.5" rx="1" fill="#10B981"/>
-      <text x="485" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="800" fill="#F8FAFC">E2E</text>
-      <text x="485" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#CBD5E1">Code to Cloud</text>
-      <text x="485" y="73" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748B">UI/UX → Backend</text>
-      <text x="485" y="87" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748B">→ AI → Cloud VPS</text>
-      <rect x="485" y="102" width="117" height="4" rx="2" fill="#1E293B"/>
-      <rect class="bar-4" x="485" y="102" width="108" height="4" rx="2" fill="#10B981"/>
+      <!-- Bento 4: E2E Ownership -->
+      <rect x="474" y="0" width="150" height="146" rx="9" fill="url(#tileBg)" stroke="#27272A" stroke-width="1.2"/>
+      <rect x="488" y="14" width="32" height="3" rx="1.5" fill="#10B981"/>
+      <text x="488" y="50" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="25" font-weight="800" fill="#FAFAFA">E2E</text>
+      <text x="488" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700" fill="#E4E4E7">Code to Bare-Metal</text>
+      <text x="488" y="91" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#71717A">UI/UX → Systems</text>
+      <text x="488" y="106" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#71717A">→ Agents → Cloud</text>
+      <rect x="488" y="124" width="122" height="4" rx="2" fill="#27272A"/>
+      <rect class="m-bar-4" x="488" y="124" width="118" height="4" rx="2" fill="#10B981"/>
     </g>
 
-    <!-- ================= RIGHT COLUMN: ANIMATED TELEMETRY TERMINAL (x: 692..1156) ================= -->
-    <g transform="translate(692, 34)">
-      <!-- Terminal Window Container -->
-      <rect x="0" y="0" width="464" height="354" rx="10" fill="url(#termGrad)" stroke="#1E293B" stroke-width="1.5"/>
+    <!-- ================= RIGHT DECK: SPLIT-PANE SYSTEMS & AGENTIC CLI HUD (x: 696..1164) ================= -->
+    <g transform="translate(696, 62)">
+      <!-- Console Window Frame -->
+      <rect x="0" y="0" width="468" height="368" rx="10" fill="url(#consoleBg)" stroke="#27272A" stroke-width="1.5"/>
 
-      <!-- Animated Horizontal Scanline inside Terminal -->
-      <rect class="scanline" x="2" y="36" width="460" height="2" fill="url(#scanGrad)"/>
+      <!-- Animated Horizontal Scanline -->
+      <rect class="term-scan" x="2" y="34" width="464" height="2" fill="url(#scanLineGrad)"/>
 
-      <!-- Terminal Title Bar -->
-      <path d="M 0 10 Q 0 0 10 0 L 454 0 Q 464 0 464 10 L 464 34 L 0 34 Z" fill="#111827"/>
-      <line x1="0" y1="34" x2="464" y2="34" stroke="#1E293B" stroke-width="1"/>
+      <!-- Console Header Bar -->
+      <path d="M 0 10 Q 0 0 10 0 L 458 0 Q 468 0 468 10 L 468 34 L 0 34 Z" fill="#16161B"/>
+      <line x1="0" y1="34" x2="468" y2="34" stroke="#27272A" stroke-width="1"/>
 
-      <!-- Window Controls -->
-      <circle cx="18" cy="17" r="5" fill="#EF4444" opacity="0.85"/>
-      <circle cx="34" cy="17" r="5" fill="#F59E0B" opacity="0.85"/>
-      <circle cx="50" cy="17" r="5" fill="#10B981" opacity="0.85"/>
+      <!-- macOS Window Controls -->
+      <circle cx="18" cy="17" r="4.8" fill="#F43F5E" opacity="0.9"/>
+      <circle cx="34" cy="17" r="4.8" fill="#F59E0B" opacity="0.9"/>
+      <circle cx="50" cy="17" r="4.8" fill="#10B981" opacity="0.9"/>
 
-      <text x="232" y="21" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#64748B">
-        fajri@architect: ~/cluster-manifest.yaml
+      <!-- Active Tab Label -->
+      <rect x="136" y="6" width="212" height="22" rx="4" fill="#0D0D11" stroke="#27272A"/>
+      <text x="242" y="20.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#D4D4D8">
+        tmux · runtime-manifest.toml
       </text>
 
-      <!-- Terminal Code Content -->
-      <g transform="translate(20, 56)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">
-        <text x="0" y="0" fill="#64748B"># Full-Stack, AI &amp; DevOps Infrastructure</text>
+      <!-- Upper Pane: Clean TOML Systems Specification -->
+      <g transform="translate(18, 54)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2">
+        <text x="0" y="0" fill="#F59E0B" font-weight="700">[architect.runtime]</text>
 
-        <text x="0" y="21">
-          <tspan fill="#38BDF8">engineer:</tspan>
-          <tspan dx="8" fill="#E2E8F0">"Fajri Abdurahman Ghurri"</tspan>
-        </text>
-
-        <text x="0" y="41">
-          <tspan fill="#38BDF8">role:</tspan>
-          <tspan dx="35" fill="#34D399">"Full-Stack, AI &amp; DevOps Engineer"</tspan>
+        <text x="0" y="20">
+          <tspan fill="#A1A1AA">principal</tspan>
+          <tspan fill="#52525B"> = </tspan>
+          <tspan fill="#FAFAFA">"Fajri Abdurahman Ghurri"</tspan>
         </text>
 
-        <text x="0" y="65" fill="#38BDF8">production_stack:</text>
-        <text x="12" y="84">
-          <tspan fill="#818CF8">frontend:</tspan>
-          <tspan dx="21" fill="#CBD5E1">[TypeScript, Next.js, React, Flutter]</tspan>
-        </text>
-        <text x="12" y="103">
-          <tspan fill="#818CF8">backend:</tspan>
-          <tspan dx="28" fill="#CBD5E1">[Go, Laravel-12, FastAPI, Node.js]</tspan>
-        </text>
-        <text x="12" y="122">
-          <tspan fill="#818CF8">ai_engine:</tspan>
-          <tspan dx="14" fill="#CBD5E1">[LLMs, Hybrid-RAG, PyTorch, YOLOv8]</tspan>
-        </text>
-        <text x="12" y="141">
-          <tspan fill="#818CF8">devops_sre:</tspan>
-          <tspan dx="7" fill="#CBD5E1">[Docker, K8s, CI/CD, Nginx, Linux]</tspan>
-        </text>
-        <text x="12" y="160">
-          <tspan fill="#818CF8">datastores:</tspan>
-          <tspan dx="7" fill="#CBD5E1">[PostgreSQL, MySQL, Redis, VectorDB]</tspan>
+        <text x="0" y="39">
+          <tspan fill="#A1A1AA">web_mobile</tspan>
+          <tspan fill="#52525B"> = </tspan>
+          <tspan fill="#E4E4E7">["TS", "Next.js", "React", "Flutter", "Swift"]</tspan>
         </text>
 
-        <text x="0" y="186" fill="#38BDF8">live_infrastructure:</text>
+        <text x="0" y="58">
+          <tspan fill="#A1A1AA">core_sys</tspan>
+          <tspan fill="#52525B">   = </tspan>
+          <tspan fill="#FB923C">["Go", "Rust", "Laravel-12", "FastAPI"]</tspan>
+        </text>
 
-        <!-- Cluster 1 with Pulsing Status Dot -->
-        <circle cx="16" cy="201" r="3.5" fill="#10B981">
-          <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="0s" repeatCount="indefinite"/>
+        <text x="0" y="77">
+          <tspan fill="#A1A1AA">agentic_ai</tspan>
+          <tspan fill="#52525B"> = </tspan>
+          <tspan fill="#22D3EE">["Agent-CLI", "Hybrid-RAG", "PyTorch", "YOLO"]</tspan>
+        </text>
+
+        <text x="0" y="96">
+          <tspan fill="#A1A1AA">cloud_sre</tspan>
+          <tspan fill="#52525B">  = </tspan>
+          <tspan fill="#34D399">["Docker", "K8s", "CI/CD", "Nginx", "Linux"]</tspan>
+        </text>
+
+        <text x="0" y="115">
+          <tspan fill="#A1A1AA">datastores</tspan>
+          <tspan fill="#52525B"> = </tspan>
+          <tspan fill="#E4E4E7">["PostgreSQL", "Redis", "pgvector", "MySQL"]</tspan>
+        </text>
+      </g>
+
+      <!-- Tmux Split Pane Divider -->
+      <line x1="0" y1="186" x2="468" y2="186" stroke="#27272A" stroke-width="1.2"/>
+      <rect x="16" y="177" width="172" height="18" rx="3" fill="#16161B" stroke="#27272A"/>
+      <text x="102" y="189.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#F59E0B">
+        LIVE TELEMETRY &amp; AGENT BUS
+      </text>
+
+      <!-- Lower Pane: Live Service Daemons & Rust CLI Prompt -->
+      <g transform="translate(18, 214)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">
+        <!-- Service 1 -->
+        <circle cx="6" cy="-4" r="3.5" fill="#F97316">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" begin="0s" repeatCount="indefinite"/>
         </circle>
-        <text x="26" y="205">
-          <tspan fill="#94A3B8">fullstack_saas:</tspan>
-          <tspan dx="14" fill="#10B981">ONLINE · ERP, Commerce &amp; Apps</tspan>
+        <text x="18" y="0">
+          <tspan fill="#FB923C" font-weight="700">rust-agent-cli</tspan>
+          <tspan dx="10" fill="#71717A">::</tspan>
+          <tspan dx="6" fill="#D4D4D8">tokio · 20+ skills · multi-llm</tspan>
         </text>
 
-        <!-- Cluster 2 with Pulsing Status Dot -->
-        <circle cx="16" cy="221" r="3.5" fill="#10B981">
-          <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="0.5s" repeatCount="indefinite"/>
+        <!-- Service 2 -->
+        <circle cx="6" cy="20" r="3.5" fill="#22D3EE">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" begin="0.4s" repeatCount="indefinite"/>
         </circle>
-        <text x="26" y="225">
-          <tspan fill="#94A3B8">ai_rag_gateway:</tspan>
-          <tspan dx="14" fill="#10B981">ONLINE · Multi-LLM &amp; Vision</tspan>
+        <text x="18" y="24">
+          <tspan fill="#22D3EE" font-weight="700">go-worker-mesh</tspan>
+          <tspan dx="10" fill="#71717A">::</tspan>
+          <tspan dx="6" fill="#D4D4D8">goroutines · bot-core · &lt;15ms</tspan>
         </text>
 
-        <!-- Cluster 3 with Pulsing Status Dot -->
-        <circle cx="16" cy="241" r="3.5" fill="#10B981">
-          <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="1.0s" repeatCount="indefinite"/>
+        <!-- Service 3 -->
+        <circle cx="6" cy="44" r="3.5" fill="#F59E0B">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" begin="0.8s" repeatCount="indefinite"/>
         </circle>
-        <text x="26" y="245">
-          <tspan fill="#94A3B8">cloud_devops:</tspan>
-          <tspan dx="28" fill="#10B981">ONLINE · Docker, CI/CD &amp; VPS</tspan>
+        <text x="18" y="48">
+          <tspan fill="#FBBF24" font-weight="700">fullstack-saas</tspan>
+          <tspan dx="10" fill="#71717A">::</tspan>
+          <tspan dx="6" fill="#D4D4D8">nextjs · laravel-12 · flutter</tspan>
         </text>
 
-        <!-- Live Interactive Command Prompt with Blinking Block Cursor -->
-        <text x="0" y="274">
-          <tspan fill="#10B981">fajri@infra</tspan><tspan fill="#64748B">:</tspan><tspan fill="#38BDF8">~</tspan><tspan fill="#CBD5E1">$ kubectl get pods --all-ns </tspan><tspan class="cursor" fill="#38BDF8">█</tspan>
+        <!-- Service 4 -->
+        <circle cx="6" cy="68" r="3.5" fill="#10B981">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" begin="1.2s" repeatCount="indefinite"/>
+        </circle>
+        <text x="18" y="72">
+          <tspan fill="#34D399" font-weight="700">k8s-cloud-sre </tspan>
+          <tspan dx="10" fill="#71717A">::</tspan>
+          <tspan dx="6" fill="#10B981">HEALTHY · zero-downtime ci/cd</tspan>
+        </text>
+
+        <!-- Active CLI Command Prompt -->
+        <rect x="0" y="94" width="432" height="32" rx="6" fill="#141419" stroke="#27272A"/>
+        <text x="12" y="114" font-size="11">
+          <tspan fill="#F59E0B" font-weight="700">❯</tspan>
+          <tspan dx="6" fill="#10B981">agent-core</tspan>
+          <tspan fill="#A1A1AA"> --provider router --verify-sla </tspan>
+          <tspan class="term-cursor" fill="#F59E0B">█</tspan>
         </text>
       </g>
     </g>
+
+    <!-- Outer Hairline Frame & Sweeping Ferric Laser -->
+    <rect x="1" y="1" width="1198" height="462" rx="13" fill="none" stroke="#27272A" stroke-width="1.5"/>
+    <rect x="-340" y="0.5" width="340" height="2.5" fill="url(#amberLaser)">
+      <animate attributeName="x" values="-340;1200;-340" dur="7.5s" repeatCount="indefinite"/>
+    </rect>
   </g>
 </svg>
