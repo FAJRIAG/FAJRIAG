@@ -1,69 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 124" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="100%" height="100%">
   <defs>
-    <linearGradient id="footObsidian" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#09090B"/>
-      <stop offset="50%" stop-color="#111115"/>
-      <stop offset="100%" stop-color="#09090B"/>
+    <linearGradient id="colophonBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B0C0E"/>
+      <stop offset="100%" stop-color="#08090A"/>
     </linearGradient>
-
-    <linearGradient id="footLaser" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#09090B" stop-opacity="0"/>
-      <stop offset="45%" stop-color="#F59E0B" stop-opacity="0.95"/>
-      <stop offset="70%" stop-color="#10B981" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
-    </linearGradient>
-
-    <linearGradient id="amberWave" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.14"/>
-      <stop offset="50%" stop-color="#F97316" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.14"/>
-    </linearGradient>
-
-    <linearGradient id="emeraldWave" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.10"/>
-      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0.10"/>
-    </linearGradient>
-
-    <pattern id="footDots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="0.75" fill="#27272A"/>
-    </pattern>
-
     <clipPath id="footClip">
-      <rect width="1200" height="124" rx="12"/>
+      <rect width="1200" height="84" rx="8"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#footClip)">
-    <rect width="1200" height="124" rx="12" fill="url(#footObsidian)"/>
-    <rect width="1200" height="124" rx="12" fill="url(#footDots)"/>
+    <rect width="1200" height="84" rx="8" fill="url(#colophonBg)"/>
 
-    <!-- Flowing Horizon Waves -->
-    <g>
-      <path d="M 0 96 Q 150 80 300 96 T 600 96 T 900 96 T 1200 96 T 1500 96 T 1800 96 T 2100 96 T 2400 96 L 2400 128 L 0 128 Z" fill="url(#amberWave)">
-        <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="9.5s" repeatCount="indefinite"/>
-      </path>
-      <path d="M -1200 102 Q -1050 116 -900 102 T -600 102 T -300 102 T 0 102 T 300 102 T 600 102 T 900 102 T 1200 102 L 1200 128 L -1200 128 Z" fill="url(#emeraldWave)">
-        <animateTransform attributeName="transform" type="translate" from="0 0" to="1200 0" dur="12.5s" repeatCount="indefinite"/>
-      </path>
-    </g>
-
-    <!-- Status Pill Indicator -->
-    <circle cx="600" cy="24" r="3" fill="#10B981">
-      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
-    </circle>
-
-    <text x="600" y="48" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FAFAFA" letter-spacing="1.8">
-      FAJRI ABDURAHMAN GHURRI // FULL-STACK · AGENTIC AI · SYSTEMS &amp; CLOUD DEVOPS
+    <text x="40" y="36" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#D0D6E0" letter-spacing="1">
+      FAJRI ABDURAHMAN GHURRI
     </text>
-    <text x="600" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" fill="#A1A1AA">
-      TypeScript · Next.js · Go · Rust · Laravel 12 · Python · Flutter · PyTorch · Docker · Kubernetes · CI/CD · Linux · Indonesia
+    <text x="40" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#6E747E">
+      Systems, Full-Stack &amp; Applied AI Engineering · Indonesia (UTC+7)
     </text>
 
-    <!-- Outer Hairline Border & Sweeping Horizon Laser -->
-    <rect x="1" y="1" width="1198" height="122" rx="11" fill="none" stroke="#27272A" stroke-width="1.5"/>
-    <rect x="-300" y="0.5" width="300" height="2" fill="url(#footLaser)">
-      <animate attributeName="x" values="-300;1200;-300" dur="8s" repeatCount="indefinite"/>
-    </rect>
+    <text x="1160" y="36" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8A8F98">
+      Rust · Go · TypeScript · Laravel 12 · Python · PyTorch · Kubernetes · Linux
+    </text>
+    <text x="1160" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#5C6068">
+      github.com/FAJRIAG · fajriabdurahmanghurri@gmail.com
+    </text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="82.5" rx="7.5" fill="none" stroke="#22252A" stroke-width="1.5"/>
   </g>
 </svg>
