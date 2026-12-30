@@ -180,24 +180,24 @@
       </circle>
 
       <text x="16" y="25" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#A5B4FC" letter-spacing="0.8">
-        03 // AGENTIC AI &amp; INFERENCE
+        03 // GPU LLM SERVING &amp; RAG
       </text>
       <text x="16" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">
-        MCP Agents, RRF RAG &amp; CV
+        vLLM, ROCm, MCP &amp; Vision
       </text>
 
       <g transform="translate(16, 62)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.4" fill="#E2E8F0">
         <rect x="0" y="0" width="218" height="30" rx="5" fill="#0B101A" stroke="#1E293B"/>
-        <text x="109" y="19" text-anchor="middle">Tool-Use Agents &amp; MCP Bus</text>
+        <text x="109" y="19" text-anchor="middle">vLLM (FP8+MTP) · MI300X ROCm</text>
 
         <rect x="0" y="38" width="218" height="30" rx="5" fill="#0B101A" stroke="#1E293B"/>
-        <text x="109" y="57" text-anchor="middle">Hybrid RAG (Dense+BM25 RRF)</text>
+        <text x="109" y="57" text-anchor="middle">Hybrid RAG (BM25+RRF) &amp; MCP</text>
 
         <rect x="0" y="76" width="218" height="30" rx="5" fill="#0B101A" stroke="#1E293B"/>
-        <text x="109" y="95" text-anchor="middle">PyTorch · YOLOv8 · Phoneme</text>
+        <text x="109" y="95" text-anchor="middle">PyTorch · YOLOv8 · Ollama T4</text>
       </g>
       <text x="125" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">
-        Cross-Reranker · Multi-LLM Failover
+        H100 / MI300X · OpenAI /v1 · Rerank
       </text>
     </g>
 

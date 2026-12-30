@@ -83,7 +83,7 @@
       GITHUB ENGINEERING TELEMETRY // POLYGLOT ALLOCATION &amp; SYSTEMS CADENCE (@FAJRIAG)
     </text>
     <text x="1164" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#94A3B8">
-      79 ENGINEERED REPOSITORIES · 2020 — PRESENT
+      80 ENGINEERED REPOSITORIES · 2020 — PRESENT
     </text>
 
     <!-- ================= LEFT BENTO: FOOTPRINT & RUNTIME DISTRIBUTION (x: 34..586) ================= -->
@@ -110,9 +110,9 @@
         <rect x="0" y="0" width="160" height="86" rx="7" fill="#0B101A" stroke="#1E293B">
           <animate attributeName="stroke" values="#1E293B;#38BDF8;#1E293B" dur="4s" begin="1.3s" repeatCount="indefinite"/>
         </rect>
-        <text x="80" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22.5" font-weight="800" fill="#38BDF8">79</text>
+        <text x="80" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22.5" font-weight="800" fill="#38BDF8">80</text>
         <text x="80" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Engineered Systems</text>
-        <text x="80" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">SaaS, CLI, AI &amp; Infra</text>
+        <text x="80" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">SaaS, CLI &amp; GPU LLM</text>
       </g>
 
       <!-- Stat 3 -->
@@ -127,7 +127,7 @@
 
       <!-- Stacked Language Allocation Bar -->
       <text x="24" y="160" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" fill="#94A3B8" letter-spacing="0.7">
-        PRIMARY LANGUAGE ALLOCATION ACROSS 79 REPOSITORIES
+        PRIMARY LANGUAGE ALLOCATION ACROSS 80 REPOSITORIES
       </text>
 
       <g transform="translate(24, 172)" clip-path="url(#barClip)">
@@ -150,7 +150,7 @@
         <text x="194" y="0">PHP &amp; Laravel 12 (32%)</text>
 
         <circle cx="372" cy="-4" r="4" fill="#A855F7"/>
-        <text x="382" y="0">Python &amp; ML (19%)</text>
+        <text x="382" y="0">Python &amp; GPU (20%)</text>
       </g>
 
       <!-- Legend Row 2 -->
@@ -159,11 +159,11 @@
         <text x="15" y="0" fill="#FBBF24" font-weight="600">Go &amp; Rust Systems (9%)</text>
 
         <circle cx="184" cy="-4" r="4" fill="#10B981"/>
-        <text x="194" y="0">Flutter · Swift · C++ (7%)</text>
+        <text x="194" y="0">Flutter · Swift · C++ (6%)</text>
       </g>
 
       <text x="24" y="257" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">
-        Verified via GitHub GraphQL API · Includes ferox (Rust), Go Bot Mesh, Hybrid RAG &amp; Enterprise ERP
+        Includes ferox (Rust), llm-serving-toolkit (vLLM / MI300X ROCm), Go Bot Mesh &amp; Hybrid RAG
       </text>
     </g>
 
@@ -219,10 +219,10 @@
 
       <!-- Progression Labels -->
       <g transform="translate(0, 214)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#64748B">
-        <text x="24" y="0">Multi-Tenant SaaS</text>
-        <text x="176" y="0">Hybrid RRF RAG</text>
-        <text x="322" y="0">Go Workers &amp; SRE</text>
-        <text x="534" y="0" text-anchor="end" fill="#FBBF24">ferox Rust Agent CLI</text>
+        <text x="24" y="0">Enterprise SaaS</text>
+        <text x="156" y="0">Hybrid RRF RAG</text>
+        <text x="288" y="0">Go &amp; Cloud SRE</text>
+        <text x="534" y="0" text-anchor="end" fill="#FBBF24">ferox + GPU LLM Serving</text>
       </g>
 
       <!-- Bottom Verified Invariant Pills -->
@@ -231,10 +231,10 @@
         <text x="61" y="15.5" text-anchor="middle" fill="#FBBF24">Seatbelt / bwrap</text>
 
         <rect x="129" y="0" width="122" height="24" rx="4" fill="#0B101A" stroke="#1E293B"/>
-        <text x="190" y="15.5" text-anchor="middle" fill="#38BDF8">BM25 + pgvector</text>
+        <text x="190" y="15.5" text-anchor="middle" fill="#38BDF8">vLLM FP8 · MI300X</text>
 
         <rect x="258" y="0" width="122" height="24" rx="4" fill="#0B101A" stroke="#1E293B"/>
-        <text x="319" y="15.5" text-anchor="middle" fill="#A5B4FC">Redis Backpressure</text>
+        <text x="319" y="15.5" text-anchor="middle" fill="#A5B4FC">BM25 + pgvector</text>
 
         <rect x="387" y="0" width="123" height="24" rx="4" fill="#0B101A" stroke="#1E293B"/>
         <text x="448.5" y="15.5" text-anchor="middle" fill="#34D399">Zero-Downtime K8s</text>

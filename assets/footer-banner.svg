@@ -45,8 +45,8 @@
     <text x="600" y="44" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F1F5F9" letter-spacing="1.8">
       FAJRI ABDURAHMAN GHURRI // SYSTEMS · FULL-STACK · AGENTIC AI · CLOUD SRE
     </text>
-    <text x="600" y="67" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" fill="#94A3B8">
-      Rust (Tokio) · Go · TypeScript · Next.js · Laravel 12 · Python · PyTorch · Flutter · Docker · Kubernetes · Linux · Indonesia
+    <text x="600" y="67" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.7" fill="#94A3B8">
+      Rust (Tokio) · Go · TypeScript · Next.js · Laravel 12 · vLLM / ROCm · PyTorch · Flutter · Docker · Kubernetes · Linux · Indonesia
     </text>
   </g>
 </svg>

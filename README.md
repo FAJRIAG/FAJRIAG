@@ -8,23 +8,23 @@
 
   <!-- Animated Monospace Systems Engineering Headline -->
   <a href="https://github.com/FAJRIAG">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14.5&duration=2700&pause=950&color=F59E0B&center=true&vCenter=true&width=980&height=38&lines=Native+Rust+Agentic+CLI+(ferox)+%C2%B7+~5.5MB+Static+Binary+%C2%B7+Seatbelt+%26+Bubblewrap+OS+Sandbox;High-Concurrency+Go+Backends+%C2%B7+Bounded+Worker+Pools+%C2%B7+Redis+Streams+%C2%B7+%3C50ms+p99+Dispatch;Hybrid+RAG+Architecture+%C2%B7+Dense+pgvector+%2B+BM25+RRF+Fusion+%C2%B7+Cross-Encoder+Re-Ranking;Enterprise+Full-Stack+%26+Mobile+%C2%B7+TypeScript%2C+Next.js%2C+Laravel+12%2C+Flutter+%26+Native+Swift;Zero-Downtime+Cloud+SRE+%C2%B7+Docker%2C+Kubernetes%2C+Nginx+TLS+1.3%2C+Cloudflare+WAF+%26+Linux+VPS" alt="Systems Engineering Headline" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14.5&duration=2700&pause=950&color=F59E0B&center=true&vCenter=true&width=990&height=38&lines=Native+Rust+Agentic+CLI+(ferox)+%C2%B7+~5.5MB+Static+Binary+%C2%B7+Seatbelt+%26+Bubblewrap+OS+Sandbox;GPU+LLM+Serving+(llm-serving-toolkit)+%C2%B7+Modal+vLLM+(FP8+%2B+MTP)+%C2%B7+AMD+MI300X+ROCm+%26+Dual-T4;High-Concurrency+Go+Backends+%C2%B7+Bounded+Worker+Pools+%C2%B7+Redis+Streams+%C2%B7+%3C50ms+p99+Dispatch;Hybrid+RAG+Architecture+%C2%B7+Dense+pgvector+%2B+BM25+RRF+Fusion+%C2%B7+Cross-Encoder+Re-Ranking;Enterprise+Full-Stack+%26+Cloud+SRE+%C2%B7+TypeScript%2C+Next.js%2C+Laravel+12%2C+Kubernetes+%26+Linux+VPS" alt="Systems Engineering Headline" />
   </a>
   <br/>
 
-  <!-- Executive Dark-Obsidian Action & Verification Badges -->
+  <!-- Executive Dark-Obsidian Action & Open-Source Verification Badges -->
   <p align="center">
-    <a href="mailto:fajriabdurahmanghurri@gmail.com">
-      <img src="https://img.shields.io/badge/EMAIL-fajriabdurahmanghurri%40gmail.com-0D121C?style=for-the-badge&logo=gmail&logoColor=F59E0B&labelColor=06080D" alt="Email" />
+    <a href="https://github.com/FAJRIAG/ferox">
+      <img src="https://img.shields.io/badge/OSS-ferox%20(Rust%20Agent%20CLI)-0D121C?style=for-the-badge&logo=rust&logoColor=F97316&labelColor=06080D" alt="ferox Open Source" />
+    </a>
+    <a href="https://github.com/FAJRIAG/llm-serving-toolkit">
+      <img src="https://img.shields.io/badge/OSS-llm--serving--toolkit%20(vLLM%20%C2%B7%20ROCm)-0D121C?style=for-the-badge&logo=amd&logoColor=F59E0B&labelColor=06080D" alt="llm-serving-toolkit Open Source" />
     </a>
     <a href="https://linkedin.com/in/fajri-abdurahman-ghurri/">
-      <img src="https://img.shields.io/badge/LINKEDIN-Fajri%20Abdurahman%20Ghurri-0D121C?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=06080D" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LINKEDIN-Fajri%20A.%20Ghurri-0D121C?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=06080D" alt="LinkedIn" />
     </a>
-    <a href="https://github.com/FAJRIAG/ferox">
-      <img src="https://img.shields.io/badge/OPEN%20SOURCE-ferox%20(Rust%20Agent%20CLI)-0D121C?style=for-the-badge&logo=rust&logoColor=F97316&labelColor=06080D" alt="ferox Open Source" />
-    </a>
-    <a href="https://github.com/FAJRIAG?tab=repositories">
-      <img src="https://img.shields.io/badge/PORTFOLIO-79%20Engineered%20Systems-0D121C?style=for-the-badge&logo=github&logoColor=10B981&labelColor=06080D" alt="79 Engineered Systems" />
+    <a href="mailto:fajriabdurahmanghurri@gmail.com">
+      <img src="https://img.shields.io/badge/EMAIL-Contact-0D121C?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=06080D" alt="Email" />
     </a>
   </p>
 </div>
@@ -36,21 +36,21 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>Systems, Full-Stack &amp; Agentic AI Profile (EN)</h4>
+      <h4>Systems, Full-Stack &amp; AI Infrastructure Profile (EN)</h4>
       <p>
-        <strong>Systems, Full-Stack &amp; Agentic AI Engineer</strong> specializing in the end-to-end architecture, low-overhead runtime design, and production operation of <strong>compiled CLI &amp; agentic tooling (<code>Rust</code>)</strong>, <strong>bounded-concurrency backend services (<code>Go</code>, <code>FastAPI</code>, <code>Laravel 12</code>)</strong>, <strong>multi-tenant enterprise platforms (<code>TypeScript</code>, <code>Next.js</code>, <code>Flutter</code>, <code>Swift</code>)</strong>, and <strong>grounded ML/RAG pipelines</strong>.
+        <strong>Systems, Full-Stack &amp; Agentic AI Engineer</strong> specializing in the end-to-end architecture and production operation of <strong>compiled CLI &amp; agentic tooling (<code>Rust</code>)</strong>, <strong>heterogeneous GPU LLM serving (<code>vLLM</code>, <code>AMD MI300X ROCm</code>, <code>FP8 / MTP</code>)</strong>, <strong>bounded-concurrency backends (<code>Go</code>, <code>FastAPI</code>, <code>Laravel 12</code>)</strong>, and <strong>multi-tenant enterprise platforms (<code>TypeScript</code>, <code>Next.js</code>, <code>Flutter</code>, <code>Swift</code>)</strong>.
       </p>
       <p>
-        Across <strong>79 shipped software repositories</strong> and <strong>11,380+ verified contributions</strong>, I own systems from OS-level process sandboxing and distributed message queues down to relational/vector storage tuning (<em>PostgreSQL, pgvector, Redis Streams</em>) and zero-downtime Linux clusters (<em>Docker, Kubernetes, Nginx TLS 1.3, Cloudflare WAF</em>).
+        Across <strong>80 shipped software repositories</strong> and <strong>11,380+ verified contributions</strong>, I engineer systems from GPU inference kernels and OS-level process sandboxing down to relational/vector storage tuning (<em>PostgreSQL, pgvector, Redis Streams</em>) and zero-downtime Linux clusters (<em>Docker, Kubernetes, Nginx TLS 1.3, Cloudflare WAF</em>).
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>Profil Rekayasa Sistem &amp; Arsitektur (ID)</h4>
+      <h4>Profil Rekayasa Sistem &amp; Infrastruktur AI (ID)</h4>
       <p>
-        <strong>Systems, Full-Stack &amp; Agentic AI Engineer</strong> dengan spesialisasi pada perancangan arsitektur, rekayasa runtime berefisiensi tinggi, dan operasional produksi untuk <strong>sistem CLI &amp; Agentic AI native (<code>Rust</code>)</strong>, <strong>layanan backend berkonkurensi terukur (<code>Go</code>, <code>FastAPI</code>, <code>Laravel 12</code>)</strong>, <strong>platform enterprise multi-tenant (<code>TypeScript</code>, <code>Next.js</code>, <code>Flutter</code>, <code>Swift</code>)</strong>, serta <strong>pipeline Hybrid RAG &amp; Computer Vision</strong>.
+        <strong>Systems, Full-Stack &amp; Agentic AI Engineer</strong> dengan spesialisasi pada perancangan arsitektur dan operasional produksi untuk <strong>sistem CLI &amp; Agentic AI native (<code>Rust</code>)</strong>, <strong>infrastruktur GPU LLM serving (<code>vLLM</code>, <code>AMD MI300X ROCm</code>, <code>FP8 / MTP</code>)</strong>, <strong>backend berkonkurensi terukur (<code>Go</code>, <code>FastAPI</code>, <code>Laravel 12</code>)</strong>, serta <strong>platform enterprise multi-tenant (<code>TypeScript</code>, <code>Next.js</code>, <code>Flutter</code>, <code>Swift</code>)</strong>.
       </p>
       <p>
-        Telah membangun dan mengoperasikan <strong>79 repositori sistem</strong> dengan <strong>11.380+ kontribusi terverifikasi</strong> dari hulu ke hilir (<em>Code-to-Bare-Metal</em>)—mencakup isolasi sandbox tingkat OS, antrean pesan terdistribusi, optimasi database/vektor, hingga orkestrasi container dan hardening server Linux.
+        Telah membangun dan mengoperasikan <strong>80 repositori sistem</strong> dengan <strong>11.380+ kontribusi terverifikasi</strong> dari hulu ke hilir (<em>Code-to-Bare-Metal</em>)—mencakup optimasi inferensi multi-GPU, isolasi sandbox tingkat OS, antrean pesan terdistribusi, hingga orkestrasi container dan server Linux.
       </p>
     </td>
   </tr>
@@ -58,31 +58,31 @@
 
 ---
 
-## Featured Open-Source Systems Artifact
+## Featured Open-Source Systems Artifacts
 
-### [`ferox` (`Fe₂O₃`)](https://github.com/FAJRIAG/ferox) — Universal Native Agentic Coding CLI in Rust
+### 01 · [`ferox` (`Fe₂O₃`)](https://github.com/FAJRIAG/ferox) — Universal Native Agentic Coding CLI in Rust
 
 <p>
-  <a href="https://github.com/FAJRIAG/ferox"><img src="https://img.shields.io/badge/RUNTIME-Rust%20%2F%20Tokio%20Async-0D121C?style=flat-square&logo=rust&logoColor=F97316&labelColor=06080D" alt="Rust Tokio" /></a>
+  <a href="https://github.com/FAJRIAG/ferox"><img src="https://img.shields.io/badge/REPO-FAJRIAG%2Fferox-0D121C?style=flat-square&logo=github&logoColor=F97316&labelColor=06080D" alt="FAJRIAG/ferox" /></a>
+  <img src="https://img.shields.io/badge/RUNTIME-Rust%20%2F%20Tokio%20Async-0D121C?style=flat-square&logo=rust&logoColor=F97316&labelColor=06080D" alt="Rust Tokio" />
   <img src="https://img.shields.io/badge/FOOTPRINT-~5.5%20MB%20Zero--Dep%20Binary-0D121C?style=flat-square&logoColor=F59E0B&labelColor=06080D" alt="5.5MB Binary" />
   <img src="https://img.shields.io/badge/SANDBOX-macOS%20Seatbelt%20%26%20Linux%20bwrap-0D121C?style=flat-square&logo=linux&logoColor=38BDF8&labelColor=06080D" alt="OS Sandbox" />
-  <img src="https://img.shields.io/badge/CAPABILITIES-11%20Tools%20%C2%B7%2020%20Skills%20%C2%B7%20MCP-0D121C?style=flat-square&logoColor=10B981&labelColor=06080D" alt="MCP & Skills" />
-  <img src="https://img.shields.io/badge/TARGETS-Darwin%20%C2%B7%20Linux%20%C2%B7%20Win64-0D121C?style=flat-square&logoColor=818CF8&labelColor=06080D" alt="5 Targets" />
+  <img src="https://img.shields.io/badge/AGENT_BUS-11%20Tools%20%C2%B7%2020%20Skills%20%C2%B7%20MCP-0D121C?style=flat-square&logoColor=10B981&labelColor=06080D" alt="MCP & Skills" />
 </p>
 
-A standalone, zero-dependency agentic coding CLI and interactive TUI compiled to a **`~5.5 MB` native Rust binary** (eliminating `Node.js` / `Python` runtime overhead) and engineered to execute autonomous multi-step engineering workflows against any OpenAI-compatible foundation model provider.
+A standalone, zero-dependency agentic coding CLI and interactive TUI compiled to a **`~5.5 MB` native Rust binary** (eliminating `Node.js` / `Python` runtime overhead) and engineered to execute autonomous multi-step engineering workflows against any OpenAI-compatible (`/v1`) inference endpoint.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <ul>
-        <li><strong>Cross-Platform Native Compilation:</strong> Prebuilt release artifacts across 5 target triples (<code>aarch64</code>/<code>x86_64</code> macOS, <code>aarch64</code>/<code>x86_64</code> Linux GNU, <code>x86_64</code> Windows MSVC) with sub-millisecond cold start.</li>
+        <li><strong>Cross-Platform Native Compilation:</strong> Prebuilt release binaries across 5 target triples (<code>aarch64</code>/<code>x86_64</code> macOS, <code>aarch64</code>/<code>x86_64</code> Linux GNU, <code>x86_64</code> Windows MSVC) with sub-millisecond cold start.</li>
         <li><strong>OS-Level Process &amp; Filesystem Sandboxing:</strong> Enforces least-privilege shell execution via <strong>macOS Seatbelt (<code>sandbox-exec</code>)</strong>, <strong>Linux Bubblewrap (<code>bwrap</code>)</strong>, environment secret scrubbing, and process-tree termination.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <ul>
-        <li><strong>Autonomous Agent Loop, Subagents &amp; MCP:</strong> Ships 11 native workspace tools, subagent task delegation, <strong>Model Context Protocol (<code>MCP</code>)</strong> integration, and 20 built-in expert skills (<code>skills.sh</code> compatible) over streaming SSE.</li>
+        <li><strong>Autonomous Agent Loop, Subagents &amp; MCP:</strong> Ships 11 native workspace tools, subagent delegation, <strong>Model Context Protocol (<code>MCP</code>)</strong> integration, and 20 built-in expert skills (<code>skills.sh</code> compatible) over streaming SSE.</li>
         <li><strong>Cryptographic Atomic Self-Updater:</strong> Non-blocking release checks paired with <code>SHA256SUMS.txt</code> verification and atomic in-place binary replacement (<code>ferox --update</code>).</li>
       </ul>
     </td>
@@ -95,16 +95,51 @@ curl -fsSL https://raw.githubusercontent.com/FAJRIAG/ferox/master/install.sh | s
 
 ---
 
+### 02 · [`llm-serving-toolkit`](https://github.com/FAJRIAG/llm-serving-toolkit) — Multi-Backend Open-Weight GPU LLM Serving Stack
+
+<p>
+  <a href="https://github.com/FAJRIAG/llm-serving-toolkit"><img src="https://img.shields.io/badge/REPO-FAJRIAG%2Fllm--serving--toolkit-0D121C?style=flat-square&logo=github&logoColor=F59E0B&labelColor=06080D" alt="FAJRIAG/llm-serving-toolkit" /></a>
+  <img src="https://img.shields.io/badge/ENGINES-Modal%20vLLM%20%C2%B7%20PyTorch%20ROCm%20%C2%B7%20Ollama-0D121C?style=flat-square&logo=pytorch&logoColor=F97316&labelColor=06080D" alt="vLLM ROCm Ollama" />
+  <img src="https://img.shields.io/badge/ACCELERATORS-H100%20%2F%20L40S%20%C2%B7%20MI300X%20(192GB)%20%C2%B7%202x%20T4-0D121C?style=flat-square&logo=nvidia&logoColor=10B981&labelColor=06080D" alt="GPUs" />
+  <img src="https://img.shields.io/badge/PRECISION-Block--FP8%20%C2%B7%20MTP%20Speculative%20%C2%B7%20GGUF%20IQ4__XS-0D121C?style=flat-square&logoColor=38BDF8&labelColor=06080D" alt="FP8 MTP" />
+  <a href="https://github.com/FAJRIAG/llm-serving-toolkit/actions/workflows/ci.yml"><img src="https://img.shields.io/badge/CI-Verified%20%C2%B7%20MIT%20License-0D121C?style=flat-square&logo=githubactions&logoColor=38BDF8&labelColor=06080D" alt="CI Verified" /></a>
+</p>
+
+Production templates, kernel workarounds, and throughput benchmarks for deploying **OpenAI-compatible (`/v1/chat/completions`) open-weight LLM inference** (27B+ models) across heterogeneous datacenter GPUs—designed as a drop-in serving backend for `ferox`, OpenAI SDKs, and agentic coding gateways.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <ul>
+        <li><strong>Serverless vLLM on NVIDIA L40S / H100 (<code>Modal</code>):</strong> Configured with native <strong>block-FP8</strong> weights, <strong>Multi-Token Prediction (<code>MTP</code>, <code>num_speculative_tokens=3</code>)</strong> speculative decoding, FP8 KV cache quantization, persistent HF <code>Volume</code> caching, and scale-to-zero (<code>120s</code>).</li>
+        <li><strong>AMD Instinct MI300X (<code>192 GB HBM3</code> · <code>ROCm</code>):</strong> Resolves the ROCm Triton <code>finegrained-fp8</code> autotuner crash via direct <code>FineGrainedFP8Config(dequantize=True)</code> execution on <code>rocBLAS</code> BF16 GEMMs (<code>53.8 GB VRAM</code>, <strong>~14.3 tok/s</strong> on 27B) with real-time <strong>TTFT &amp; tok/s</strong> telemetry.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <ul>
+        <li><strong>Multi-GPU Dual Tesla T4 (<code>30 GB</code> · <code>Ollama + GGUF</code>):</strong> Tensor/layer-split across 2× T4 GPUs (<code>15.8 GB VRAM</code> across <code>IQ4_XS</code>, <strong>~14.4 tok/s</strong> on 27B) with <code>q8_0</code> KV cache, Flash Attention, and a custom <strong>Qwen3 <code>.Tools</code> + <code>&lt;think&gt;</code> reasoning separation <code>Modelfile</code></strong> (<code>32K</code> context).</li>
+        <li><strong>Zero-Dep TTFT &amp; Throughput Verifier:</strong> Pure-stdlib streaming SSE benchmark client + automated GitHub Actions CI enforcing Python AST, notebook JSON schema, and secret hygiene checks.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+```bash
+git clone https://github.com/FAJRIAG/llm-serving-toolkit.git && modal deploy llm-serving-toolkit/modal/vllm_serverless.py
+```
+
+---
+
 ## Production System Architecture Blueprint
 
 <div align="center">
-  <img src="./assets/architecture-overview.svg" width="100%" alt="Production System Topology — Client Edge, Concurrency Core, Agentic AI & Cloud SRE" />
+  <img src="./assets/architecture-overview.svg" width="100%" alt="Production System Topology — Client Edge, Concurrency Core, GPU LLM Serving & Cloud SRE" />
 </div>
 
 <br/>
 
 <details>
-  <summary><strong>Interactive End-to-End Request &amp; Data-Flow Schematic (Mermaid) — Click to Expand</strong></summary>
+  <summary><strong>Interactive End-to-End Request &amp; GPU Inference Schematic (Mermaid) — Click to Expand</strong></summary>
   <br/>
 
 ```mermaid
@@ -121,10 +156,10 @@ flowchart LR
         B3["Laravel 12 & FastAPI Services"]
     end
 
-    subgraph AI["03 · Agentic AI, RAG & Vision"]
-        C1["Tool-Use Agents & MCP Bus"]
-        C2["Hybrid RAG (Dense + BM25 RRF)"]
-        C3["PyTorch · YOLOv8 · Phoneme AI"]
+    subgraph AI["03 · GPU LLM Serving, RAG & Vision"]
+        C1["vLLM (H100 FP8+MTP) & MI300X ROCm"]
+        C2["Hybrid RAG (Dense + BM25 RRF) & MCP"]
+        C3["PyTorch · YOLOv8 · Dual-T4 Ollama"]
     end
 
     subgraph Infra["04 · State & Cloud SRE"]
@@ -134,7 +169,7 @@ flowchart LR
     end
 
     A1 & A2 & A3 -->|Cloudflare WAF / TLS 1.3| B1 & B2 & B3
-    B1 & B2 & B3 -->|gRPC / JSON-RPC / Queues| C1 & C2 & C3
+    B1 & B2 & B3 -->|OpenAI /v1 · gRPC · JSON-RPC| C1 & C2 & C3
     B1 & B3 --> D1 & D2 & D3
     C1 & C2 & C3 --> D1 & D2
 ```
@@ -155,11 +190,11 @@ flowchart LR
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>02 · Agentic AI, Multi-LLM Gateways &amp; Hybrid RAG</h3>
+      <h3>02 · GPU LLM Serving, Agentic AI &amp; Hybrid RAG</h3>
       <ul>
-        <li><strong>Autonomous Agents &amp; Protocol Tooling:</strong> Multi-turn tool-calling state machines, subagent orchestration, and <code>MCP</code> / JSON-RPC integrations with deterministic schema validation.</li>
-        <li><strong>Multi-Provider LLM Failover Gateways:</strong> OpenAI-compatible routing proxies unifying cloud and local inference endpoints with token metering, circuit breaking, and latency-aware failover.</li>
-        <li><strong>Hybrid RRF Retrieval &amp; Transformer Internals:</strong> Fusing dense vector search (<code>pgvector</code> / <code>Qdrant</code>) with lexical <code>BM25</code> via <strong>Reciprocal Rank Fusion (<code>RRF</code>)</strong> and cross-encoder re-ranking, backed by custom <code>PyTorch</code> GPT architectures.</li>
+        <li><strong>Heterogeneous GPU Inference &amp; Quantization:</strong> Deploying open-weight LLMs over <code>vLLM</code> (<code>L40S</code>/<code>H100</code> block-FP8 &amp; MTP speculative decoding), <code>AMD MI300X ROCm</code> (<code>192 GB HBM3</code>), and multi-GPU <code>Ollama GGUF</code> with structured tool-calling &amp; reasoning separation.</li>
+        <li><strong>Autonomous Agents &amp; Failover Gateways:</strong> Multi-turn tool-calling loops, <code>MCP</code> / JSON-RPC buses, and OpenAI-compatible multi-provider proxies with token metering and latency-aware failover.</li>
+        <li><strong>Hybrid RRF Retrieval:</strong> Fusing dense vector embeddings (<code>pgvector</code> / <code>Qdrant</code>) with lexical <code>BM25</code> via <strong>Reciprocal Rank Fusion (<code>RRF</code>)</strong> and cross-encoder re-ranking.</li>
       </ul>
     </td>
   </tr>
@@ -261,18 +296,18 @@ flowchart LR
 | :--- | :--- |
 | **01 · Systems & Core Languages** | ![Rust](https://img.shields.io/badge/Rust_(Tokio)-0D121C?style=flat-square&logo=rust&logoColor=F97316) ![Go](https://img.shields.io/badge/Go_(Golang)-0D121C?style=flat-square&logo=go&logoColor=00ADD8) ![TypeScript](https://img.shields.io/badge/TypeScript-0D121C?style=flat-square&logo=typescript&logoColor=38BDF8) ![Python](https://img.shields.io/badge/Python_3.12+-0D121C?style=flat-square&logo=python&logoColor=F59E0B) ![PHP](https://img.shields.io/badge/PHP_8.3+-0D121C?style=flat-square&logo=php&logoColor=818CF8) ![Dart](https://img.shields.io/badge/Dart-0D121C?style=flat-square&logo=dart&logoColor=38BDF8) ![Swift](https://img.shields.io/badge/Swift-0D121C?style=flat-square&logo=swift&logoColor=F97316) ![C++](https://img.shields.io/badge/C%2FC++-0D121C?style=flat-square&logo=cplusplus&logoColor=38BDF8) ![SQL](https://img.shields.io/badge/SQL-0D121C?style=flat-square&logo=postgresql&logoColor=38BDF8) ![Bash](https://img.shields.io/badge/Bash_%2F_Zsh-0D121C?style=flat-square&logo=gnubash&logoColor=10B981) |
 | **02 · Backend & Distributed Core** | ![Go](https://img.shields.io/badge/Go_Gin_%2F_Fiber_%2F_pgx-0D121C?style=flat-square&logo=go&logoColor=00ADD8) ![Rust](https://img.shields.io/badge/Rust_Clap_%2F_Serde_%2F_TUI-0D121C?style=flat-square&logo=rust&logoColor=F97316) ![Laravel](https://img.shields.io/badge/Laravel_12-0D121C?style=flat-square&logo=laravel&logoColor=F43F5E) ![FastAPI](https://img.shields.io/badge/FastAPI_Async-0D121C?style=flat-square&logo=fastapi&logoColor=10B981) ![Node.js](https://img.shields.io/badge/Node.js_%2F_NestJS-0D121C?style=flat-square&logo=nestjs&logoColor=F43F5E) `Bounded Worker Pools` · `OS Sandboxing (Seatbelt / bwrap)` · `Hexagonal / Clean Arch` |
-| **03 · Agentic AI, RAG & Vision** | ![PyTorch](https://img.shields.io/badge/PyTorch-0D121C?style=flat-square&logo=pytorch&logoColor=F97316) ![TensorFlow](https://img.shields.io/badge/TensorFlow-0D121C?style=flat-square&logo=tensorflow&logoColor=F59E0B) ![OpenCV](https://img.shields.io/badge/OpenCV-0D121C?style=flat-square&logo=opencv&logoColor=38BDF8) ![HuggingFace](https://img.shields.io/badge/Hugging_Face-0D121C?style=flat-square&logo=huggingface&logoColor=FBBF24) `Agentic CLI & MCP Bus` · `Multi-LLM Failover Router` · `Hybrid RAG (BM25 + Dense RRF)` · `Cross-Encoder Reranking` · `YOLOv8` · `PEFT / LoRA` |
+| **03 · GPU LLM Serving, RAG & Vision** | ![NVIDIA](https://img.shields.io/badge/vLLM_(H100_%2F_L40S_FP8_%2B_MTP)-0D121C?style=flat-square&logo=nvidia&logoColor=10B981) ![AMD](https://img.shields.io/badge/AMD_MI300X_(ROCm_192GB)-0D121C?style=flat-square&logo=amd&logoColor=F59E0B) ![Ollama](https://img.shields.io/badge/Ollama_(Multi--GPU_GGUF)-0D121C?style=flat-square&logo=ollama&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-0D121C?style=flat-square&logo=pytorch&logoColor=F97316) ![OpenCV](https://img.shields.io/badge/OpenCV_%26_YOLOv8-0D121C?style=flat-square&logo=opencv&logoColor=38BDF8) `Modal Serverless` · `Agentic MCP Bus` · `Hybrid RAG (BM25 + Dense RRF)` · `PEFT / LoRA` |
 | **04 · Frontend & Modern Web UI** | ![Next.js](https://img.shields.io/badge/Next.js_App_Router-0D121C?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-0D121C?style=flat-square&logo=react&logoColor=38BDF8) ![Vue.js](https://img.shields.io/badge/Vue.js-0D121C?style=flat-square&logo=vuedotjs&logoColor=10B981) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-0D121C?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Vite](https://img.shields.io/badge/Vite-0D121C?style=flat-square&logo=vite&logoColor=F59E0B) `Livewire` · `Inertia.js` · `Filament` · `TanStack Query` · `Zustand / Redux` · `SSR / ISR` |
 | **05 · Cloud SRE, Containers & Infra** | ![Docker](https://img.shields.io/badge/Docker_%26_Compose-0D121C?style=flat-square&logo=docker&logoColor=38BDF8) ![Kubernetes](https://img.shields.io/badge/Kubernetes-0D121C?style=flat-square&logo=kubernetes&logoColor=38BDF8) ![Terraform](https://img.shields.io/badge/Terraform_%26_Ansible-0D121C?style=flat-square&logo=terraform&logoColor=818CF8) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions_%26_GitLab_CI-0D121C?style=flat-square&logo=githubactions&logoColor=38BDF8) ![Linux](https://img.shields.io/badge/Linux_VPS_Hardening-0D121C?style=flat-square&logo=ubuntu&logoColor=F97316) ![Nginx](https://img.shields.io/badge/Nginx_%2F_Caddy_TLS_1.3-0D121C?style=flat-square&logo=nginx&logoColor=10B981) ![Cloudflare](https://img.shields.io/badge/Cloudflare_WAF_%26_DNS-0D121C?style=flat-square&logo=cloudflare&logoColor=F59E0B) ![Grafana](https://img.shields.io/badge/Prometheus_%26_Grafana-0D121C?style=flat-square&logo=grafana&logoColor=F59E0B) |
 | **06 · Datastores, Cache & Vector** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_(pgvector_%2F_PostGIS)-0D121C?style=flat-square&logo=postgresql&logoColor=38BDF8) ![MySQL](https://img.shields.io/badge/MySQL_%2F_MariaDB-0D121C?style=flat-square&logo=mysql&logoColor=38BDF8) ![Redis](https://img.shields.io/badge/Redis_(Streams_%2F_PubSub_%2F_Locks)-0D121C?style=flat-square&logo=redis&logoColor=EF4444) ![MongoDB](https://img.shields.io/badge/MongoDB-0D121C?style=flat-square&logo=mongodb&logoColor=10B981) ![Supabase](https://img.shields.io/badge/Supabase-0D121C?style=flat-square&logo=supabase&logoColor=10B981) `Qdrant / Chroma` · `Prisma` · `Eloquent` · `GORM` · `SQLAlchemy` |
-| **07 · Mobile, Protocols & Edge IoT** | ![Flutter](https://img.shields.io/badge/Flutter_Clean_Arch-0D121C?style=flat-square&logo=flutter&logoColor=38BDF8) ![Swift](https://img.shields.io/badge/Native_Swift_iOS-0D121C?style=flat-square&logo=swift&logoColor=F97316) ![GraphQL](https://img.shields.io/badge/GraphQL_%2F_gRPC_%2F_JSON--RPC-0D121C?style=flat-square&logo=graphql&logoColor=F43F5E) ![ESP32](https://img.shields.io/badge/ESP32_%C2%B7_MQTT_%C2%B7_Node--RED-0D121C?style=flat-square&logo=arduino&logoColor=10B981) `WebSockets / SSE` · `OAuth 2.0 / JWT / RBAC` · `Spatial DSS (AHP / TOPSIS / SMART)` |
+| **07 · Mobile, Protocols & Edge IoT** | ![Flutter](https://img.shields.io/badge/Flutter_Clean_Arch-0D121C?style=flat-square&logo=flutter&logoColor=38BDF8) ![Swift](https://img.shields.io/badge/Native_Swift_iOS-0D121C?style=flat-square&logo=swift&logoColor=F97316) ![GraphQL](https://img.shields.io/badge/GraphQL_%2F_gRPC_%2F_JSON--RPC-0D121C?style=flat-square&logo=graphql&logoColor=F43F5E) ![ESP32](https://img.shields.io/badge/ESP32_%C2%B7_MQTT_%C2%B7_Node--RED-0D121C?style=flat-square&logo=arduino&logoColor=10B981) `OpenAI /v1 SSE` · `WebSockets` · `OAuth 2.0 / JWT / RBAC` · `Spatial DSS (AHP / TOPSIS / SMART)` |
 
 ---
 
 ## GitHub Engineering Telemetry & Polyglot Footprint
 
 <div align="center">
-  <img src="./assets/github-telemetry.svg" width="100%" alt="GitHub Engineering Telemetry — 79 Engineered Systems & Polyglot Allocation" />
+  <img src="./assets/github-telemetry.svg" width="100%" alt="GitHub Engineering Telemetry — 80 Engineered Systems & Polyglot Allocation" />
 </div>
 
 ---
@@ -291,7 +326,7 @@ flowchart LR
 
 ## Executive Contact & Engineering Inquiries
 
-Available for **Senior / Staff Systems & Full-Stack Engineering (`Rust` / `Go` / `TypeScript` / `Next.js` / `Laravel`)**, **Agentic AI & Applied ML Infrastructure**, and **Cloud / DevOps Architecture Consulting**.
+Available for **Senior / Staff Systems & Full-Stack Engineering (`Rust` / `Go` / `TypeScript` / `Next.js` / `Laravel`)**, **GPU LLM Serving & Agentic AI Infrastructure (`vLLM` / `ROCm` / `PyTorch`)**, and **Cloud / DevOps Architecture Consulting**.
 
 - **Direct Email:** [fajriabdurahmanghurri@gmail.com](mailto:fajriabdurahmanghurri@gmail.com)
 - **LinkedIn Profile:** [linkedin.com/in/fajri-abdurahman-ghurri](https://linkedin.com/in/fajri-abdurahman-ghurri/)
